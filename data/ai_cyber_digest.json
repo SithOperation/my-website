@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T21:29:44.312192+00:00",
+  "generated_at": "2026-11-29T21:32:46.450302+00:00",
   "source_count": 8,
   "sources_succeeded": 2,
   "articles_collected": 3,
@@ -13,8 +13,8 @@
     {
       "source": "The Hacker News",
       "url": "https://feeds.feedburner.com/TheHackersNews",
-      "status": "success",
-      "articles": 1
+      "status": "no_new_articles",
+      "articles": 0
     },
     {
       "source": "BleepingComputer",
@@ -31,8 +31,8 @@
     {
       "source": "SecurityWeek",
       "url": "https://www.securityweek.com/feed/",
-      "status": "no_new_articles",
-      "articles": 0
+      "status": "success",
+      "articles": 1
     },
     {
       "source": "CISA Cybersecurity Advisories",
@@ -61,15 +61,15 @@
   ],
   "stories": [
     {
-      "id": "0682af214998d416",
-      "title": "College Board confirms data breach after unauthorized password changes",
+      "id": "cdf628ffcec0124c",
+      "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
       "source": "BleepingComputer",
-      "source_url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
-      "published_at": "2026-11-28T17:45:59+00:00",
-      "collected_at": "2026-11-28T21:29:42.978712+00:00",
+      "source_url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+      "published_at": "2026-11-29T15:16:42+00:00",
+      "collected_at": "2026-11-29T21:32:44.922669+00:00",
       "category": "Data Breaches",
       "severity": "Low",
-      "summary": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial aid application systems.",
+      "summary": "New Balance Japan has announced it suffered a third-party data breach that exposed 3.74 million customer records from its online store.",
       "why_it_matters": "Potentially affected organizations and individuals should follow confirmed notifications, review exposed-data risk, and strengthen monitoring for follow-on fraud or credential abuse.",
       "affected_products": [],
       "affected_vendors": [],
@@ -93,15 +93,15 @@
       "related_sources": []
     },
     {
-      "id": "f8b6c594d05d4108",
-      "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
+      "id": "f5da9e15c2fe7add",
+      "title": "Webz.io launches self-service dark web APIs with free monthly credits",
       "source": "BleepingComputer",
-      "source_url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
-      "published_at": "2026-11-28T15:32:49+00:00",
-      "collected_at": "2026-11-28T21:29:42.978838+00:00",
-      "category": "Malware",
+      "source_url": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
+      "published_at": "2026-11-29T14:20:29+00:00",
+      "collected_at": "2026-11-29T21:32:44.922797+00:00",
+      "category": "General Cybersecurity",
       "severity": "Low",
-      "summary": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware.",
+      "summary": "Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and underground discussions about their organizations.",
       "why_it_matters": "Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.",
       "affected_products": [],
       "affected_vendors": [],
@@ -112,23 +112,21 @@
       "patch_available": false,
       "vendor_advisory_url": null,
       "mitre_techniques": [],
-      "tags": [
-        "Malware"
-      ],
+      "tags": [],
       "importance_score": 0,
       "score_breakdown": [],
       "related_sources": []
     },
     {
-      "id": "98be6a877e816947",
-      "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
-      "source": "The Hacker News",
-      "source_url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
-      "published_at": "2026-11-28T08:08:11+00:00",
-      "collected_at": "2026-11-28T21:29:42.811305+00:00",
-      "category": "General Cybersecurity",
+      "id": "aaa98123dc1c8a55",
+      "title": "Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted",
+      "source": "SecurityWeek",
+      "source_url": "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/",
+      "published_at": "2026-11-29T08:30:58+00:00",
+      "collected_at": "2026-11-29T21:32:45.102170+00:00",
+      "category": "Critical Vulnerabilities",
       "severity": "Low",
-      "summary": "Cross-platform password manager pCloud Pass has confirmed it was targeted by a cyber attack after users reported seeing unknown devices being connected to their accounts.",
+      "summary": "The incident is under investigation with the White House’s National Security Council and Homeland Security Council.",
       "why_it_matters": "Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.",
       "affected_products": [],
       "affected_vendors": [],
