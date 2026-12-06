@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-05T21:41:13.212541+00:00",
+  "generated_at": "2026-12-06T21:36:38.646585+00:00",
   "source_count": 8,
-  "sources_succeeded": 4,
-  "articles_collected": 14,
-  "articles_after_deduplication": 14,
-  "stories_published": 14,
-  "critical_count": 1,
-  "high_count": 1,
+  "sources_succeeded": 1,
+  "articles_collected": 5,
+  "articles_after_deduplication": 5,
+  "stories_published": 5,
+  "critical_count": 0,
+  "high_count": 0,
   "medium_count": 0,
-  "low_count": 12,
+  "low_count": 5,
   "source_status": [
     {
       "source": "The Hacker News",
       "url": "https://feeds.feedburner.com/TheHackersNews",
-      "status": "success",
-      "articles": 6
+      "status": "no_new_articles",
+      "articles": 0
     },
     {
       "source": "BleepingComputer",
@@ -31,8 +31,8 @@
     {
       "source": "SecurityWeek",
       "url": "https://www.securityweek.com/feed/",
-      "status": "success",
-      "articles": 1
+      "status": "no_new_articles",
+      "articles": 0
     },
     {
       "source": "CISA Cybersecurity Advisories",
@@ -55,109 +55,21 @@
     {
       "source": "OpenAI News",
       "url": "https://openai.com/news/rss.xml",
-      "status": "success",
-      "articles": 2
+      "status": "no_new_articles",
+      "articles": 0
     }
   ],
   "stories": [
     {
-      "id": "161b9f91c0fec8d8",
-      "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
-      "source": "The Hacker News",
-      "source_url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
-      "published_at": "2026-12-05T05:51:09+00:00",
-      "collected_at": "2026-12-05T21:41:11.735104+00:00",
-      "category": "Active Exploitation",
-      "severity": "Critical",
-      "summary": "The U.S.",
-      "why_it_matters": "Defenders should treat this as an immediate exposure-management priority, confirm whether affected systems are internet-facing, review available indicators, and apply verified vendor mitigations or updates.",
-      "affected_products": [],
-      "affected_vendors": [],
-      "cves": [
-        "CVE-2026-80325"
-      ],
-      "cvss_score": 9.3,
-      "known_exploited": true,
-      "active_exploitation": true,
-      "patch_available": false,
-      "vendor_advisory_url": null,
-      "mitre_techniques": [],
-      "tags": [
-        "CVE"
-      ],
-      "importance_score": 67,
-      "score_breakdown": [
-        {
-          "signal": "Active exploitation",
-          "points": 25
-        },
-        {
-          "signal": "CISA KEV",
-          "points": 20
-        },
-        {
-          "signal": "Critical CVSS",
-          "points": 18
-        },
-        {
-          "signal": "CVE cited",
-          "points": 4
-        }
-      ],
-      "related_sources": []
-    },
-    {
-      "id": "c73bbbf48813a4cb",
-      "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
-      "source": "The Hacker News",
-      "source_url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
-      "published_at": "2026-12-05T11:04:59+00:00",
-      "collected_at": "2026-12-05T21:41:11.734954+00:00",
-      "category": "Active Exploitation",
-      "severity": "High",
-      "summary": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild.",
-      "why_it_matters": "Defenders should treat this as an immediate exposure-management priority, confirm whether affected systems are internet-facing, review available indicators, and apply verified vendor mitigations or updates.",
-      "affected_products": [],
-      "affected_vendors": [],
-      "cves": [
-        "CVE-2026-58072"
-      ],
-      "cvss_score": 9.0,
-      "known_exploited": false,
-      "active_exploitation": true,
-      "patch_available": false,
-      "vendor_advisory_url": null,
-      "mitre_techniques": [],
-      "tags": [
-        "CVE"
-      ],
-      "importance_score": 47,
-      "score_breakdown": [
-        {
-          "signal": "Active exploitation",
-          "points": 25
-        },
-        {
-          "signal": "Critical CVSS",
-          "points": 18
-        },
-        {
-          "signal": "CVE cited",
-          "points": 4
-        }
-      ],
-      "related_sources": []
-    },
-    {
-      "id": "3ccc371bffd4038a",
-      "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
-      "source": "The Hacker News",
-      "source_url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
-      "published_at": "2026-12-05T17:28:53+00:00",
-      "collected_at": "2026-12-05T21:41:11.734779+00:00",
-      "category": "Critical Vulnerabilities",
+      "id": "af75c21e0ebf65af",
+      "title": "Liberty Mutual investigates data breach after hackers email customers",
+      "source": "BleepingComputer",
+      "source_url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+      "published_at": "2026-12-06T21:01:30+00:00",
+      "collected_at": "2026-12-06T21:36:36.792416+00:00",
+      "category": "Ransomware",
       "severity": "Low",
-      "summary": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S.",
+      "summary": "Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information.",
       "why_it_matters": "Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.",
       "affected_products": [],
       "affected_vendors": [],
@@ -169,28 +81,28 @@
       "vendor_advisory_url": null,
       "mitre_techniques": [],
       "tags": [
-        "AI"
+        "Data Breach"
       ],
       "importance_score": 12,
       "score_breakdown": [
         {
-          "signal": "Critical infrastructure",
+          "signal": "Ransomware",
           "points": 12
         }
       ],
       "related_sources": []
     },
     {
-      "id": "d82a403de19bd83f",
-      "title": "Mixpanel discloses new security breach impacting customers",
+      "id": "e0730224fe35111a",
+      "title": "Monash IVF data breach exposes fertility, patient data",
       "source": "BleepingComputer",
-      "source_url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
-      "published_at": "2026-12-05T20:33:30+00:00",
-      "collected_at": "2026-12-05T21:41:11.829348+00:00",
-      "category": "General Cybersecurity",
+      "source_url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
+      "published_at": "2026-12-06T15:13:25+00:00",
+      "collected_at": "2026-12-06T21:36:36.792722+00:00",
+      "category": "Data Breaches",
       "severity": "Low",
-      "summary": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems.",
-      "why_it_matters": "Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.",
+      "summary": "Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients.",
+      "why_it_matters": "Potentially affected organizations and individuals should follow confirmed notifications, review exposed-data risk, and strengthen monitoring for follow-on fraud or credential abuse.",
       "affected_products": [],
       "affected_vendors": [],
       "cves": [],
@@ -200,21 +112,28 @@
       "patch_available": false,
       "vendor_advisory_url": null,
       "mitre_techniques": [],
-      "tags": [],
-      "importance_score": 0,
-      "score_breakdown": [],
+      "tags": [
+        "Data Breach"
+      ],
+      "importance_score": 10,
+      "score_breakdown": [
+        {
+          "signal": "Major data exposure",
+          "points": 10
+        }
+      ],
       "related_sources": []
     },
     {
-      "id": "58f33c5158d0277e",
-      "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+      "id": "674808351629a9f0",
+      "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
       "source": "BleepingComputer",
-      "source_url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
-      "published_at": "2026-12-05T19:29:11+00:00",
-      "collected_at": "2026-12-05T21:41:11.829438+00:00",
+      "source_url": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
+      "published_at": "2026-12-06T21:27:55+00:00",
+      "collected_at": "2026-12-06T21:36:36.792275+00:00",
       "category": "Cloud Security",
       "severity": "Low",
-      "summary": "Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet.",
+      "summary": "An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to \"hack back\" and compromise the attacker's environment.",
       "why_it_matters": "Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.",
       "affected_products": [],
       "affected_vendors": [],
@@ -231,15 +150,15 @@
       "related_sources": []
     },
     {
-      "id": "66de6da216aa9952",
-      "title": "British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead",
-      "source": "SecurityWeek",
-      "source_url": "https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/",
-      "published_at": "2026-12-05T18:48:22+00:00",
-      "collected_at": "2026-12-05T21:41:12.076316+00:00",
+      "id": "0b5574bdcccb3625",
+      "title": "Principal Financial Group hit by cyberattack, takes systems offline",
+      "source": "BleepingComputer",
+      "source_url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
+      "published_at": "2026-12-06T18:36:49+00:00",
+      "collected_at": "2026-12-06T21:36:36.792524+00:00",
       "category": "General Cybersecurity",
       "severity": "Low",
-      "summary": "She urged developers to open their labs and technologies to testing and keep humans involved in all key decisions.",
+      "summary": "Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several days.",
       "why_it_matters": "Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.",
       "affected_products": [],
       "affected_vendors": [],
@@ -256,15 +175,15 @@
       "related_sources": []
     },
     {
-      "id": "5c77d82f12d5ea51",
-      "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
-      "source": "The Hacker News",
-      "source_url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
-      "published_at": "2026-12-05T18:12:30+00:00",
-      "collected_at": "2026-12-05T21:41:11.734660+00:00",
+      "id": "94f3bf2a7f05b04e",
+      "title": "FBI urges automated defenses against AI-powered cyberattacks",
+      "source": "BleepingComputer",
+      "source_url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
+      "published_at": "2026-12-06T17:23:14+00:00",
+      "collected_at": "2026-12-06T21:36:36.792624+00:00",
       "category": "Artificial Intelligence",
       "severity": "Low",
-      "summary": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S.",
+      "summary": "The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident response to counter the speed of these attacks.",
       "why_it_matters": "Security and technology teams should assess the development for changes to model risk, data handling, access controls, and their existing AI governance.",
       "affected_products": [],
       "affected_vendors": [],
@@ -278,183 +197,6 @@
       "tags": [
         "AI"
       ],
-      "importance_score": 0,
-      "score_breakdown": [],
-      "related_sources": []
-    },
-    {
-      "id": "2f1e07f4ee29d656",
-      "title": "GL.iNet admits using reverse shells on routers during breach response",
-      "source": "BleepingComputer",
-      "source_url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
-      "published_at": "2026-12-05T15:05:15+00:00",
-      "collected_at": "2026-12-05T21:41:11.829515+00:00",
-      "category": "General Cybersecurity",
-      "severity": "Low",
-      "summary": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious.",
-      "why_it_matters": "Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.",
-      "affected_products": [],
-      "affected_vendors": [],
-      "cves": [],
-      "cvss_score": null,
-      "known_exploited": false,
-      "active_exploitation": false,
-      "patch_available": false,
-      "vendor_advisory_url": null,
-      "mitre_techniques": [],
-      "tags": [],
-      "importance_score": 0,
-      "score_breakdown": [],
-      "related_sources": []
-    },
-    {
-      "id": "59e0e37d0414d79f",
-      "title": "CTM360: Fake Google Play and App Store pages push casino scams",
-      "source": "BleepingComputer",
-      "source_url": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
-      "published_at": "2026-12-05T14:10:19+00:00",
-      "collected_at": "2026-12-05T21:41:11.829584+00:00",
-      "category": "General Cybersecurity",
-      "severity": "Low",
-      "summary": "[...]",
-      "why_it_matters": "Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.",
-      "affected_products": [],
-      "affected_vendors": [],
-      "cves": [],
-      "cvss_score": null,
-      "known_exploited": false,
-      "active_exploitation": false,
-      "patch_available": false,
-      "vendor_advisory_url": null,
-      "mitre_techniques": [],
-      "tags": [],
-      "importance_score": 0,
-      "score_breakdown": [],
-      "related_sources": []
-    },
-    {
-      "id": "c35a2012f81e6001",
-      "title": "The State of Cybersecurity in the Age of AI",
-      "source": "The Hacker News",
-      "source_url": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
-      "published_at": "2026-12-05T11:16:48+00:00",
-      "collected_at": "2026-12-05T21:41:11.734878+00:00",
-      "category": "General Cybersecurity",
-      "severity": "Low",
-      "summary": "Insights and innovations from the companies shaping what comes next Featuring: Cybersecurity is entering a period of rapid change.",
-      "why_it_matters": "Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.",
-      "affected_products": [],
-      "affected_vendors": [],
-      "cves": [],
-      "cvss_score": null,
-      "known_exploited": false,
-      "active_exploitation": false,
-      "patch_available": false,
-      "vendor_advisory_url": null,
-      "mitre_techniques": [],
-      "tags": [],
-      "importance_score": 0,
-      "score_breakdown": [],
-      "related_sources": []
-    },
-    {
-      "id": "4f74d0be62886077",
-      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "source": "OpenAI News",
-      "source_url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-      "published_at": "2026-12-05T09:00:00+00:00",
-      "collected_at": "2026-12-05T21:41:13.199456+00:00",
-      "category": "Artificial Intelligence",
-      "severity": "Low",
-      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
-      "why_it_matters": "Security and technology teams should assess the development for changes to model risk, data handling, access controls, and their existing AI governance.",
-      "affected_products": [],
-      "affected_vendors": [],
-      "cves": [],
-      "cvss_score": null,
-      "known_exploited": false,
-      "active_exploitation": false,
-      "patch_available": false,
-      "vendor_advisory_url": null,
-      "mitre_techniques": [],
-      "tags": [],
-      "importance_score": 0,
-      "score_breakdown": [],
-      "related_sources": []
-    },
-    {
-      "id": "7f0a00258ceb5ee5",
-      "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
-      "source": "The Hacker News",
-      "source_url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
-      "published_at": "2026-12-05T05:55:22+00:00",
-      "collected_at": "2026-12-05T21:41:11.735031+00:00",
-      "category": "Malware",
-      "severity": "Low",
-      "summary": "A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from Italian digital rights group Osservatorio Nessuno.",
-      "why_it_matters": "Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.",
-      "affected_products": [],
-      "affected_vendors": [],
-      "cves": [],
-      "cvss_score": null,
-      "known_exploited": false,
-      "active_exploitation": false,
-      "patch_available": false,
-      "vendor_advisory_url": null,
-      "mitre_techniques": [],
-      "tags": [],
-      "importance_score": 0,
-      "score_breakdown": [],
-      "related_sources": []
-    },
-    {
-      "id": "2fe91a352c37e690",
-      "title": "G.SKILL website hacked to distribute malware in software downloads",
-      "source": "BleepingComputer",
-      "source_url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
-      "published_at": "2026-12-04T21:56:42+00:00",
-      "collected_at": "2026-12-05T21:41:11.829645+00:00",
-      "category": "Malware",
-      "severity": "Low",
-      "summary": "The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows devices.",
-      "why_it_matters": "Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.",
-      "affected_products": [],
-      "affected_vendors": [],
-      "cves": [],
-      "cvss_score": null,
-      "known_exploited": false,
-      "active_exploitation": false,
-      "patch_available": false,
-      "vendor_advisory_url": null,
-      "mitre_techniques": [],
-      "tags": [
-        "Malware"
-      ],
-      "importance_score": 0,
-      "score_breakdown": [],
-      "related_sources": []
-    },
-    {
-      "id": "d5586bff1aad9fb6",
-      "title": "Sierra completes 3 months of work in 2 days with Codex",
-      "source": "OpenAI News",
-      "source_url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-      "published_at": "2026-12-04T00:00:00+00:00",
-      "collected_at": "2026-12-05T21:41:13.199557+00:00",
-      "category": "Artificial Intelligence",
-      "severity": "Low",
-      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
-      "why_it_matters": "Security and technology teams should assess the development for changes to model risk, data handling, access controls, and their existing AI governance.",
-      "affected_products": [],
-      "affected_vendors": [],
-      "cves": [],
-      "cvss_score": null,
-      "known_exploited": false,
-      "active_exploitation": false,
-      "patch_available": false,
-      "vendor_advisory_url": null,
-      "mitre_techniques": [],
-      "tags": [],
       "importance_score": 0,
       "score_breakdown": [],
       "related_sources": []
