@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-06T21:36:38.646585+00:00",
+  "generated_at": "2026-12-08T03:18:55.056952+00:00",
   "source_count": 8,
-  "sources_succeeded": 1,
-  "articles_collected": 5,
-  "articles_after_deduplication": 5,
-  "stories_published": 5,
-  "critical_count": 0,
+  "sources_succeeded": 6,
+  "articles_collected": 30,
+  "articles_after_deduplication": 27,
+  "stories_published": 20,
+  "critical_count": 1,
   "high_count": 0,
-  "medium_count": 0,
-  "low_count": 5,
+  "medium_count": 3,
+  "low_count": 16,
   "source_status": [
     {
       "source": "The Hacker News",
       "url": "https://feeds.feedburner.com/TheHackersNews",
-      "status": "no_new_articles",
-      "articles": 0
+      "status": "success",
+      "articles": 8
     },
     {
       "source": "BleepingComputer",
       "url": "https://www.bleepingcomputer.com/feed/",
       "status": "success",
-      "articles": 5
+      "articles": 11
     },
     {
       "source": "Krebs on Security",
@@ -31,26 +31,26 @@
     {
       "source": "SecurityWeek",
       "url": "https://www.securityweek.com/feed/",
-      "status": "no_new_articles",
-      "articles": 0
+      "status": "success",
+      "articles": 8
     },
     {
       "source": "CISA Cybersecurity Advisories",
       "url": "https://www.cisa.gov/cybersecurity-advisories/all.xml",
-      "status": "no_new_articles",
-      "articles": 0
+      "status": "success",
+      "articles": 1
     },
     {
       "source": "MIT News AI",
       "url": "https://news.mit.edu/rss/topic/artificial-intelligence2",
-      "status": "no_new_articles",
-      "articles": 0
+      "status": "success",
+      "articles": 1
     },
     {
       "source": "Google AI",
       "url": "https://blog.google/technology/ai/rss/",
-      "status": "no_new_articles",
-      "articles": 0
+      "status": "success",
+      "articles": 1
     },
     {
       "source": "OpenAI News",
@@ -61,15 +61,112 @@
   ],
   "stories": [
     {
-      "id": "af75c21e0ebf65af",
-      "title": "Liberty Mutual investigates data breach after hackers email customers",
-      "source": "BleepingComputer",
-      "source_url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
-      "published_at": "2026-12-06T21:01:30+00:00",
-      "collected_at": "2026-12-06T21:36:36.792416+00:00",
-      "category": "Ransomware",
-      "severity": "Low",
-      "summary": "Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information.",
+      "id": "0e3642a4ec95bde4",
+      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+      "source": "CISA Cybersecurity Advisories",
+      "source_url": "https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog",
+      "published_at": "2026-12-07T12:00:00+00:00",
+      "collected_at": "2026-12-08T03:18:54.163850+00:00",
+      "category": "Active Exploitation",
+      "severity": "Critical",
+      "summary": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation.",
+      "why_it_matters": "Defenders should treat this as an immediate exposure-management priority, confirm whether affected systems are internet-facing, review available indicators, and apply verified vendor mitigations or updates.",
+      "affected_products": [],
+      "affected_vendors": [],
+      "cves": [
+        "CVE-2026-145693"
+      ],
+      "cvss_score": null,
+      "known_exploited": true,
+      "active_exploitation": true,
+      "patch_available": true,
+      "vendor_advisory_url": null,
+      "mitre_techniques": [],
+      "tags": [
+        "CVE"
+      ],
+      "importance_score": 61,
+      "score_breakdown": [
+        {
+          "signal": "Active exploitation",
+          "points": 25
+        },
+        {
+          "signal": "CISA KEV",
+          "points": 20
+        },
+        {
+          "signal": "Government advisory",
+          "points": 8
+        },
+        {
+          "signal": "Patch available",
+          "points": 4
+        },
+        {
+          "signal": "CVE cited",
+          "points": 4
+        }
+      ],
+      "related_sources": [
+        {
+          "source": "The Hacker News",
+          "source_url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html"
+        }
+      ]
+    },
+    {
+      "id": "38986ea40c4c163b",
+      "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
+      "source": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
+      "published_at": "2026-12-07T12:56:26+00:00",
+      "collected_at": "2026-12-08T03:18:53.721586+00:00",
+      "category": "Critical Vulnerabilities",
+      "severity": "Medium",
+      "summary": "TeamViewer on Monday released security updates for all supported platforms, including a fix for a critical vulnerability chain that could allow an attacker to execute code over a network.",
+      "why_it_matters": "Organizations should inventory potentially affected products, review the original advisory and prioritize the available security update, and monitor for credible exploitation evidence.",
+      "affected_products": [],
+      "affected_vendors": [],
+      "cves": [
+        "CVE-2026-125690"
+      ],
+      "cvss_score": 10.0,
+      "known_exploited": false,
+      "active_exploitation": false,
+      "patch_available": true,
+      "vendor_advisory_url": null,
+      "mitre_techniques": [],
+      "tags": [
+        "CVE"
+      ],
+      "importance_score": 26,
+      "score_breakdown": [
+        {
+          "signal": "Critical CVSS",
+          "points": 18
+        },
+        {
+          "signal": "Patch available",
+          "points": 4
+        },
+        {
+          "signal": "CVE cited",
+          "points": 4
+        }
+      ],
+      "related_sources": []
+    },
+    {
+      "id": "940dbabdc7e32f79",
+      "title": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
+      "source": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
+      "published_at": "2026-12-07T16:12:42+00:00",
+      "collected_at": "2026-12-08T03:18:53.721338+00:00",
+      "category": "Active Exploitation",
+      "severity": "Medium",
+      "summary": "How much can go wrong while you're doing everything you're supposed to? Reading your work email, installing a tool with good reviews, visiting a familiar website, or paying for a newspaper subscription.",
       "why_it_matters": "Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.",
       "affected_products": [],
       "affected_vendors": [],
@@ -81,7 +178,76 @@
       "vendor_advisory_url": null,
       "mitre_techniques": [],
       "tags": [
-        "Data Breach"
+        "Zero-Day"
+      ],
+      "importance_score": 18,
+      "score_breakdown": [
+        {
+          "signal": "Zero-day",
+          "points": 18
+        }
+      ],
+      "related_sources": []
+    },
+    {
+      "id": "9bdc03825a2349d4",
+      "title": "Microsoft Warns of Exploited Exchange Zero-Day",
+      "source": "SecurityWeek",
+      "source_url": "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/",
+      "published_at": "2026-12-07T07:48:45+00:00",
+      "collected_at": "2026-12-08T03:18:53.973169+00:00",
+      "category": "Active Exploitation",
+      "severity": "Medium",
+      "summary": "The flaw allows an unauthenticated attacker to read a recipient’s emails or send mail on their behalf.",
+      "why_it_matters": "Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.",
+      "affected_products": [],
+      "affected_vendors": [],
+      "cves": [],
+      "cvss_score": null,
+      "known_exploited": false,
+      "active_exploitation": false,
+      "patch_available": false,
+      "vendor_advisory_url": null,
+      "mitre_techniques": [],
+      "tags": [
+        "Zero-Day"
+      ],
+      "importance_score": 18,
+      "score_breakdown": [
+        {
+          "signal": "Zero-day",
+          "points": 18
+        }
+      ],
+      "related_sources": [
+        {
+          "source": "BleepingComputer",
+          "source_url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/"
+        }
+      ]
+    },
+    {
+      "id": "def062cb384af964",
+      "title": "US Power Giant NRG Reveals Customer Data Theft",
+      "source": "SecurityWeek",
+      "source_url": "https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/",
+      "published_at": "2026-12-07T12:49:10+00:00",
+      "collected_at": "2026-12-08T03:18:53.972743+00:00",
+      "category": "Ransomware",
+      "severity": "Low",
+      "summary": "The LockBit ransomware group claimed it hacked the systems of NRG subsidiary Direct Energy just days earlier.",
+      "why_it_matters": "Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.",
+      "affected_products": [],
+      "affected_vendors": [],
+      "cves": [],
+      "cvss_score": null,
+      "known_exploited": false,
+      "active_exploitation": false,
+      "patch_available": false,
+      "vendor_advisory_url": null,
+      "mitre_techniques": [],
+      "tags": [
+        "Ransomware"
       ],
       "importance_score": 12,
       "score_breakdown": [
@@ -93,15 +259,15 @@
       "related_sources": []
     },
     {
-      "id": "e0730224fe35111a",
-      "title": "Monash IVF data breach exposes fertility, patient data",
+      "id": "b8d919b7dd6471d6",
+      "title": "NRG Energy discloses data breach exposing customer information",
       "source": "BleepingComputer",
-      "source_url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
-      "published_at": "2026-12-06T15:13:25+00:00",
-      "collected_at": "2026-12-06T21:36:36.792722+00:00",
+      "source_url": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
+      "published_at": "2026-12-07T11:18:27+00:00",
+      "collected_at": "2026-12-08T03:18:53.783244+00:00",
       "category": "Data Breaches",
       "severity": "Low",
-      "summary": "Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients.",
+      "summary": "Fortune 500 company NRG Energy has disclosed a data breach after attackers stole the personal information of an unknown number of customers.",
       "why_it_matters": "Potentially affected organizations and individuals should follow confirmed notifications, review exposed-data risk, and strengthen monitoring for follow-on fraud or credential abuse.",
       "affected_products": [],
       "affected_vendors": [],
@@ -125,65 +291,88 @@
       "related_sources": []
     },
     {
-      "id": "674808351629a9f0",
-      "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
+      "id": "ec032da732ad5af8",
+      "title": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
       "source": "BleepingComputer",
-      "source_url": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
-      "published_at": "2026-12-06T21:27:55+00:00",
-      "collected_at": "2026-12-06T21:36:36.792275+00:00",
+      "source_url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
+      "published_at": "2026-12-07T09:34:17+00:00",
+      "collected_at": "2026-12-08T03:18:53.783324+00:00",
       "category": "Cloud Security",
       "severity": "Low",
-      "summary": "An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to \"hack back\" and compromise the attacker's environment.",
-      "why_it_matters": "Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.",
+      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials.",
+      "why_it_matters": "Organizations should inventory potentially affected products, review the original advisory, and monitor for credible exploitation evidence.",
       "affected_products": [],
       "affected_vendors": [],
-      "cves": [],
+      "cves": [
+        "CVE-2026-139934"
+      ],
       "cvss_score": null,
       "known_exploited": false,
       "active_exploitation": false,
       "patch_available": false,
       "vendor_advisory_url": null,
       "mitre_techniques": [],
-      "tags": [],
-      "importance_score": 0,
-      "score_breakdown": [],
-      "related_sources": []
+      "tags": [
+        "CVE"
+      ],
+      "importance_score": 4,
+      "score_breakdown": [
+        {
+          "signal": "CVE cited",
+          "points": 4
+        }
+      ],
+      "related_sources": [
+        {
+          "source": "SecurityWeek",
+          "source_url": "https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/"
+        }
+      ]
     },
     {
-      "id": "0b5574bdcccb3625",
-      "title": "Principal Financial Group hit by cyberattack, takes systems offline",
-      "source": "BleepingComputer",
-      "source_url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
-      "published_at": "2026-12-06T18:36:49+00:00",
-      "collected_at": "2026-12-06T21:36:36.792524+00:00",
-      "category": "General Cybersecurity",
+      "id": "a41179952f244b51",
+      "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
+      "source": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
+      "published_at": "2026-12-07T05:42:14+00:00",
+      "collected_at": "2026-12-08T03:18:53.721969+00:00",
+      "category": "Critical Vulnerabilities",
       "severity": "Low",
-      "summary": "Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several days.",
-      "why_it_matters": "Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.",
+      "summary": "Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions.",
+      "why_it_matters": "Organizations should inventory potentially affected products, review the original advisory, and monitor for credible exploitation evidence.",
       "affected_products": [],
       "affected_vendors": [],
-      "cves": [],
+      "cves": [
+        "CVE-2026-129817"
+      ],
       "cvss_score": null,
       "known_exploited": false,
       "active_exploitation": false,
       "patch_available": false,
       "vendor_advisory_url": null,
       "mitre_techniques": [],
-      "tags": [],
-      "importance_score": 0,
-      "score_breakdown": [],
+      "tags": [
+        "CVE"
+      ],
+      "importance_score": 4,
+      "score_breakdown": [
+        {
+          "signal": "CVE cited",
+          "points": 4
+        }
+      ],
       "related_sources": []
     },
     {
-      "id": "94f3bf2a7f05b04e",
-      "title": "FBI urges automated defenses against AI-powered cyberattacks",
+      "id": "372747007977091a",
+      "title": "AARP takes systems offline over AI-related security concerns",
       "source": "BleepingComputer",
-      "source_url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
-      "published_at": "2026-12-06T17:23:14+00:00",
-      "collected_at": "2026-12-06T21:36:36.792624+00:00",
+      "source_url": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",
+      "published_at": "2026-12-08T01:25:53+00:00",
+      "collected_at": "2026-12-08T03:18:53.782497+00:00",
       "category": "Artificial Intelligence",
       "severity": "Low",
-      "summary": "The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident response to counter the speed of these attacks.",
+      "summary": "AARP has taken some of its online systems offline to strengthen security safeguards amid what it describes as rapid changes in artificial intelligence, disrupting access to member accounts and services.",
       "why_it_matters": "Security and technology teams should assess the development for changes to model risk, data handling, access controls, and their existing AI governance.",
       "affected_products": [],
       "affected_vendors": [],
@@ -197,6 +386,287 @@
       "tags": [
         "AI"
       ],
+      "importance_score": 0,
+      "score_breakdown": [],
+      "related_sources": []
+    },
+    {
+      "id": "4ce45e8eb6bdb33e",
+      "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
+      "source": "BleepingComputer",
+      "source_url": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
+      "published_at": "2026-12-07T22:32:02+00:00",
+      "collected_at": "2026-12-08T03:18:53.782621+00:00",
+      "category": "Malware",
+      "severity": "Low",
+      "summary": "Threat actors are flooding GitHub with hundreds of fake repositories impersonating popular Windows applications to distribute information-stealing malware in ClickFix attacks.",
+      "why_it_matters": "Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.",
+      "affected_products": [],
+      "affected_vendors": [],
+      "cves": [],
+      "cvss_score": null,
+      "known_exploited": false,
+      "active_exploitation": false,
+      "patch_available": false,
+      "vendor_advisory_url": null,
+      "mitre_techniques": [],
+      "tags": [
+        "Malware"
+      ],
+      "importance_score": 0,
+      "score_breakdown": [],
+      "related_sources": []
+    },
+    {
+      "id": "20d60771357a1ad2",
+      "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
+      "source": "BleepingComputer",
+      "source_url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
+      "published_at": "2026-12-07T22:15:18+00:00",
+      "collected_at": "2026-12-08T03:18:53.782722+00:00",
+      "category": "Cloud Security",
+      "severity": "Low",
+      "summary": "Cloud computing company NHN Cloud has confirmed that hackers compromised its infrastructure by exploiting vulnerabilities in NVIDIA GPU drivers.",
+      "why_it_matters": "Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.",
+      "affected_products": [],
+      "affected_vendors": [],
+      "cves": [],
+      "cvss_score": null,
+      "known_exploited": false,
+      "active_exploitation": false,
+      "patch_available": false,
+      "vendor_advisory_url": null,
+      "mitre_techniques": [],
+      "tags": [],
+      "importance_score": 0,
+      "score_breakdown": [],
+      "related_sources": []
+    },
+    {
+      "id": "cb0155aefa4ac046",
+      "title": "LG Energy Solution cyberattack disrupts global production",
+      "source": "BleepingComputer",
+      "source_url": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
+      "published_at": "2026-12-07T20:30:40+00:00",
+      "collected_at": "2026-12-08T03:18:53.782815+00:00",
+      "category": "General Cybersecurity",
+      "severity": "Low",
+      "summary": "LG Energy Solution Co.",
+      "why_it_matters": "Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.",
+      "affected_products": [],
+      "affected_vendors": [],
+      "cves": [],
+      "cvss_score": null,
+      "known_exploited": false,
+      "active_exploitation": false,
+      "patch_available": false,
+      "vendor_advisory_url": null,
+      "mitre_techniques": [],
+      "tags": [],
+      "importance_score": 0,
+      "score_breakdown": [],
+      "related_sources": []
+    },
+    {
+      "id": "25b12c711f53d1ec",
+      "title": "HashiCorp GitHub breach exposes keys used to publish software",
+      "source": "BleepingComputer",
+      "source_url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
+      "published_at": "2026-12-07T18:25:28+00:00",
+      "collected_at": "2026-12-08T03:18:53.782901+00:00",
+      "category": "General Cybersecurity",
+      "severity": "Low",
+      "summary": "Hackers compromised two HashiCorp bot accounts to run credential-stealing workflows across 12 repositories, including Vault and major Terraform providers, likely stealing release-signing credentials.",
+      "why_it_matters": "Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.",
+      "affected_products": [],
+      "affected_vendors": [],
+      "cves": [],
+      "cvss_score": null,
+      "known_exploited": false,
+      "active_exploitation": false,
+      "patch_available": false,
+      "vendor_advisory_url": null,
+      "mitre_techniques": [],
+      "tags": [],
+      "importance_score": 0,
+      "score_breakdown": [],
+      "related_sources": []
+    },
+    {
+      "id": "e247d10d144848f4",
+      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "source": "Google AI",
+      "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+      "published_at": "2026-12-07T18:00:00+00:00",
+      "collected_at": "2026-12-08T03:18:54.619238+00:00",
+      "category": "Artificial Intelligence",
+      "severity": "Low",
+      "summary": "Abstract intersecting boxes",
+      "why_it_matters": "Security and technology teams should assess the development for changes to model risk, data handling, access controls, and their existing AI governance.",
+      "affected_products": [],
+      "affected_vendors": [],
+      "cves": [],
+      "cvss_score": null,
+      "known_exploited": false,
+      "active_exploitation": false,
+      "patch_available": false,
+      "vendor_advisory_url": null,
+      "mitre_techniques": [],
+      "tags": [],
+      "importance_score": 0,
+      "score_breakdown": [],
+      "related_sources": []
+    },
+    {
+      "id": "c70e756845d948e9",
+      "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
+      "source": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
+      "published_at": "2026-12-07T17:50:04+00:00",
+      "collected_at": "2026-12-08T03:18:53.721187+00:00",
+      "category": "Artificial Intelligence",
+      "severity": "Low",
+      "summary": "An unknown threat actor has been observed leveraging a large language model (LLM)-assisted workflow to target three different entities, with each attack \"faster and more technically complex than the last.\" According to CrowdStrike Counter Adversary Operations (CAO), the \"human guided agentic attack\" took place between October 4 and 9, 2026, and involved the attacker compromising the Apereo",
+      "why_it_matters": "Security and technology teams should assess the development for changes to model risk, data handling, access controls, and their existing AI governance.",
+      "affected_products": [],
+      "affected_vendors": [],
+      "cves": [],
+      "cvss_score": null,
+      "known_exploited": false,
+      "active_exploitation": false,
+      "patch_available": false,
+      "vendor_advisory_url": null,
+      "mitre_techniques": [],
+      "tags": [
+        "AI"
+      ],
+      "importance_score": 0,
+      "score_breakdown": [],
+      "related_sources": []
+    },
+    {
+      "id": "26976d8653f2131f",
+      "title": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
+      "source": "BleepingComputer",
+      "source_url": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/",
+      "published_at": "2026-12-07T15:00:10+00:00",
+      "collected_at": "2026-12-08T03:18:53.782987+00:00",
+      "category": "Malware",
+      "severity": "Low",
+      "summary": "Cybercriminals are exploiting interest in GTA VI to distribute infostealers, steal payment information, and deploy remote access malware.",
+      "why_it_matters": "Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.",
+      "affected_products": [],
+      "affected_vendors": [],
+      "cves": [],
+      "cvss_score": null,
+      "known_exploited": false,
+      "active_exploitation": false,
+      "patch_available": false,
+      "vendor_advisory_url": null,
+      "mitre_techniques": [],
+      "tags": [
+        "Malware"
+      ],
+      "importance_score": 0,
+      "score_breakdown": [],
+      "related_sources": []
+    },
+    {
+      "id": "ba472f60314b6bc5",
+      "title": "DoorDash hack allegedly exposed 274 million email addresses",
+      "source": "BleepingComputer",
+      "source_url": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
+      "published_at": "2026-12-07T14:51:42+00:00",
+      "collected_at": "2026-12-08T03:18:53.783074+00:00",
+      "category": "General Cybersecurity",
+      "severity": "Low",
+      "summary": "Breach notification service Have I Been Pwned (HIBP) received 274 million unique email addresses allegedly obtained from the DoorDash hack disclosed last week.",
+      "why_it_matters": "Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.",
+      "affected_products": [],
+      "affected_vendors": [],
+      "cves": [],
+      "cvss_score": null,
+      "known_exploited": false,
+      "active_exploitation": false,
+      "patch_available": false,
+      "vendor_advisory_url": null,
+      "mitre_techniques": [],
+      "tags": [],
+      "importance_score": 0,
+      "score_breakdown": [],
+      "related_sources": []
+    },
+    {
+      "id": "1bab589296c523ad",
+      "title": "Method Security Hits $1.4 Billion Valuation With $140 Million Series B",
+      "source": "SecurityWeek",
+      "source_url": "https://www.securityweek.com/method-security-hits-1-4-billion-valuation-with-140-million-series-b/",
+      "published_at": "2026-12-07T14:26:42+00:00",
+      "collected_at": "2026-12-08T03:18:53.972533+00:00",
+      "category": "General Cybersecurity",
+      "severity": "Low",
+      "summary": "The company will expand its engineering and deployment teams to reach more finance and national security organizations in the US.",
+      "why_it_matters": "Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.",
+      "affected_products": [],
+      "affected_vendors": [],
+      "cves": [],
+      "cvss_score": null,
+      "known_exploited": false,
+      "active_exploitation": false,
+      "patch_available": false,
+      "vendor_advisory_url": null,
+      "mitre_techniques": [],
+      "tags": [],
+      "importance_score": 0,
+      "score_breakdown": [],
+      "related_sources": []
+    },
+    {
+      "id": "09471ae4077500be",
+      "title": "What does it mean to be a scientist in a world with AI?",
+      "source": "MIT News AI",
+      "source_url": "https://news.mit.edu/2026/demis-hassabis-what-does-it-mean-be-scientist-world-ai-1207",
+      "published_at": "2026-12-07T14:00:00+00:00",
+      "collected_at": "2026-12-08T03:18:54.375502+00:00",
+      "category": "Artificial Intelligence",
+      "severity": "Low",
+      "summary": "Nobel laureate Demis Hassabis discussed the technology’s potential to transform scientific discovery in a conversation with MIT President Sally Kornbluth.",
+      "why_it_matters": "Security and technology teams should assess the development for changes to model risk, data handling, access controls, and their existing AI governance.",
+      "affected_products": [],
+      "affected_vendors": [],
+      "cves": [],
+      "cvss_score": null,
+      "known_exploited": false,
+      "active_exploitation": false,
+      "patch_available": false,
+      "vendor_advisory_url": null,
+      "mitre_techniques": [],
+      "tags": [],
+      "importance_score": 0,
+      "score_breakdown": [],
+      "related_sources": []
+    },
+    {
+      "id": "5f3a79a9483b4e39",
+      "title": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
+      "source": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
+      "published_at": "2026-12-07T13:44:30+00:00",
+      "collected_at": "2026-12-08T03:18:53.721476+00:00",
+      "category": "General Cybersecurity",
+      "severity": "Low",
+      "summary": "Attackers using AI only have to change one thing to beat a single-stage detection.",
+      "why_it_matters": "Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.",
+      "affected_products": [],
+      "affected_vendors": [],
+      "cves": [],
+      "cvss_score": null,
+      "known_exploited": false,
+      "active_exploitation": false,
+      "patch_available": false,
+      "vendor_advisory_url": null,
+      "mitre_techniques": [],
+      "tags": [],
       "importance_score": 0,
       "score_breakdown": [],
       "related_sources": []
