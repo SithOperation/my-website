@@ -1,50 +1,50 @@
 {
-  "generated_at": "2026-12-09T00:30:57.359885+00:00",
+  "generated_at": "2026-12-10T04:52:27.753051+00:00",
   "source_count": 8,
-  "sources_succeeded": 7,
-  "articles_collected": 50,
-  "articles_after_deduplication": 46,
+  "sources_succeeded": 8,
+  "articles_collected": 44,
+  "articles_after_deduplication": 40,
   "stories_published": 20,
   "critical_count": 1,
   "high_count": 0,
-  "medium_count": 12,
-  "low_count": 7,
+  "medium_count": 5,
+  "low_count": 14,
   "source_status": [
     {
       "source": "The Hacker News",
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "status": "success",
-      "articles": 9
+      "articles": 12
     },
     {
       "source": "BleepingComputer",
       "url": "https://www.bleepingcomputer.com/feed/",
       "status": "success",
-      "articles": 15
+      "articles": 11
     },
     {
       "source": "Krebs on Security",
       "url": "https://krebsonsecurity.com/feed/",
-      "status": "no_new_articles",
-      "articles": 0
+      "status": "success",
+      "articles": 1
     },
     {
       "source": "SecurityWeek",
       "url": "https://www.securityweek.com/feed/",
       "status": "success",
-      "articles": 10
+      "articles": 9
     },
     {
       "source": "CISA Cybersecurity Advisories",
       "url": "https://www.cisa.gov/cybersecurity-advisories/all.xml",
       "status": "success",
-      "articles": 9
+      "articles": 1
     },
     {
       "source": "MIT News AI",
       "url": "https://news.mit.edu/rss/topic/artificial-intelligence2",
       "status": "success",
-      "articles": 2
+      "articles": 5
     },
     {
       "source": "Google AI",
@@ -61,31 +61,36 @@
   ],
   "stories": [
     {
-      "id": "cfb9986f3870a096",
-      "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
-      "source": "The Hacker News",
-      "source_url": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
-      "published_at": "2026-12-08T06:10:57+00:00",
-      "collected_at": "2026-12-09T00:30:54.582116+00:00",
+      "id": "c7da010ead1f8a49",
+      "title": "CISA Adds Six Known Exploited Vulnerabilities to Catalog",
+      "source": "CISA Cybersecurity Advisories",
+      "source_url": "https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog",
+      "published_at": "2026-12-09T12:00:00+00:00",
+      "collected_at": "2026-12-10T04:52:26.454723+00:00",
       "category": "Active Exploitation",
       "severity": "Critical",
-      "summary": "The U.S.",
+      "summary": "CISA has added six new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation.",
       "why_it_matters": "Defenders should treat this as an immediate exposure-management priority, confirm whether affected systems are internet-facing, review available indicators, and apply verified vendor mitigations or updates.",
       "affected_products": [],
       "affected_vendors": [],
       "cves": [
-        "CVE-2026-145693"
+        "CVE-2026-131530",
+        "CVE-2026-142748",
+        "CVE-2026-144435",
+        "CVE-2026-145717",
+        "CVE-2026-23871",
+        "CVE-2026-52910"
       ],
-      "cvss_score": 9.3,
+      "cvss_score": null,
       "known_exploited": true,
       "active_exploitation": true,
-      "patch_available": false,
+      "patch_available": true,
       "vendor_advisory_url": null,
       "mitre_techniques": [],
       "tags": [
         "CVE"
       ],
-      "importance_score": 67,
+      "importance_score": 61,
       "score_breakdown": [
         {
           "signal": "Active exploitation",
@@ -94,94 +99,6 @@
         {
           "signal": "CISA KEV",
           "points": 20
-        },
-        {
-          "signal": "Critical CVSS",
-          "points": 18
-        },
-        {
-          "signal": "CVE cited",
-          "points": 4
-        }
-      ],
-      "related_sources": []
-    },
-    {
-      "id": "7ad813bd0e4038e0",
-      "title": "Hitachi Energy RTU500 series CMU",
-      "source": "CISA Cybersecurity Advisories",
-      "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03",
-      "published_at": "2026-12-08T12:00:00+00:00",
-      "collected_at": "2026-12-09T00:30:55.795534+00:00",
-      "category": "Critical Vulnerabilities",
-      "severity": "Medium",
-      "summary": "View CSAF Summary Hitachi Energy is aware of vulnerabilities that affect RTU500 product versions listed in this document.",
-      "why_it_matters": "Organizations should inventory potentially affected products, review the original advisory and prioritize the available security update, and monitor for credible exploitation evidence.",
-      "affected_products": [],
-      "affected_vendors": [],
-      "cves": [
-        "CVE-2026-10765"
-      ],
-      "cvss_score": null,
-      "known_exploited": false,
-      "active_exploitation": false,
-      "patch_available": true,
-      "vendor_advisory_url": null,
-      "mitre_techniques": [],
-      "tags": [
-        "CVE"
-      ],
-      "importance_score": 28,
-      "score_breakdown": [
-        {
-          "signal": "Critical infrastructure",
-          "points": 12
-        },
-        {
-          "signal": "Government advisory",
-          "points": 8
-        },
-        {
-          "signal": "Patch available",
-          "points": 4
-        },
-        {
-          "signal": "CVE cited",
-          "points": 4
-        }
-      ],
-      "related_sources": []
-    },
-    {
-      "id": "98768d50f2230d74",
-      "title": "Siemens Desigo CC, Siveillance Control",
-      "source": "CISA Cybersecurity Advisories",
-      "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05",
-      "published_at": "2026-12-08T12:00:00+00:00",
-      "collected_at": "2026-12-09T00:30:55.803345+00:00",
-      "category": "Critical Vulnerabilities",
-      "severity": "Medium",
-      "summary": "View CSAF Summary On November 17, 2026, the OpenJDK project released security updates addressing a critical vulnerability in the hardware-accelerated Base64 decoder in the OpenJDK HotSpot JVM, commonly referred to as \"Java4Shell\" (tracked as CVE-2026-114938).",
-      "why_it_matters": "Organizations should inventory potentially affected products, review the original advisory and prioritize the available security update, and monitor for credible exploitation evidence.",
-      "affected_products": [],
-      "affected_vendors": [],
-      "cves": [
-        "CVE-2026-114938"
-      ],
-      "cvss_score": null,
-      "known_exploited": false,
-      "active_exploitation": false,
-      "patch_available": true,
-      "vendor_advisory_url": null,
-      "mitre_techniques": [],
-      "tags": [
-        "CVE"
-      ],
-      "importance_score": 28,
-      "score_breakdown": [
-        {
-          "signal": "Critical infrastructure",
-          "points": 12
         },
         {
           "signal": "Government advisory",
@@ -198,25 +115,33 @@
       ],
       "related_sources": [
         {
-          "source": "CISA Cybersecurity Advisories",
-          "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07"
+          "source": "The Hacker News",
+          "source_url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html"
         },
         {
-          "source": "CISA Cybersecurity Advisories",
-          "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04"
+          "source": "The Hacker News",
+          "source_url": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html"
+        },
+        {
+          "source": "SecurityWeek",
+          "source_url": "https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/"
+        },
+        {
+          "source": "BleepingComputer",
+          "source_url": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/"
         }
       ]
     },
     {
-      "id": "c37e32ce8003f8e2",
-      "title": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
-      "source": "BleepingComputer",
-      "source_url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/",
-      "published_at": "2026-12-08T11:35:20+00:00",
-      "collected_at": "2026-12-09T00:30:54.785611+00:00",
+      "id": "c449d995c449fd12",
+      "title": "Chrome, Firefox Updates Patch 387 Vulnerabilities",
+      "source": "SecurityWeek",
+      "source_url": "https://www.securityweek.com/chrome-firefox-updates-patch-387-vulnerabilities/",
+      "published_at": "2026-12-09T11:30:21+00:00",
+      "collected_at": "2026-12-10T04:52:25.864838+00:00",
       "category": "Active Exploitation",
       "severity": "Medium",
-      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to mitigate an actively exploited Exchange Server flaw.",
+      "summary": "The browser updates resolve nearly 170 critical and high-severity flaws.",
       "why_it_matters": "Defenders should treat this as an immediate exposure-management priority, confirm whether affected systems are internet-facing, review available indicators, and apply verified vendor mitigations or updates.",
       "affected_products": [],
       "affected_vendors": [],
@@ -238,246 +163,30 @@
       "related_sources": []
     },
     {
-      "id": "f54fdd5b22ab5b46",
-      "title": "Siemens Mendix OIDC Provider",
-      "source": "CISA Cybersecurity Advisories",
-      "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08",
-      "published_at": "2026-12-08T12:00:00+00:00",
-      "collected_at": "2026-12-09T00:30:55.793968+00:00",
-      "category": "Critical Vulnerabilities",
+      "id": "336e0ce7e8e4586e",
+      "title": "Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login",
+      "source": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html",
+      "published_at": "2026-12-09T06:22:09+00:00",
+      "collected_at": "2026-12-10T04:52:25.438622+00:00",
+      "category": "Cloud Security",
       "severity": "Medium",
-      "summary": "View CSAF Summary Mendix OIDC Provider contains a token verification vulnerability that could allow an remote attack to hijack an Account.",
-      "why_it_matters": "Organizations should inventory potentially affected products, review the original advisory, and monitor for credible exploitation evidence.",
-      "affected_products": [],
-      "affected_vendors": [],
-      "cves": [
-        "CVE-2026-124981"
-      ],
-      "cvss_score": null,
-      "known_exploited": false,
-      "active_exploitation": false,
-      "patch_available": false,
-      "vendor_advisory_url": null,
-      "mitre_techniques": [],
-      "tags": [
-        "CVE"
-      ],
-      "importance_score": 24,
-      "score_breakdown": [
-        {
-          "signal": "Critical infrastructure",
-          "points": 12
-        },
-        {
-          "signal": "Government advisory",
-          "points": 8
-        },
-        {
-          "signal": "CVE cited",
-          "points": 4
-        }
-      ],
-      "related_sources": []
-    },
-    {
-      "id": "6d64b457e445c883",
-      "title": "CISA Malcolm",
-      "source": "CISA Cybersecurity Advisories",
-      "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02",
-      "published_at": "2026-12-08T12:00:00+00:00",
-      "collected_at": "2026-12-09T00:30:55.794380+00:00",
-      "category": "Government Advisories",
-      "severity": "Medium",
-      "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to read and write data, bypass login requirements, inject fabricated indicators, leak exception detail, or execute scripts.",
-      "why_it_matters": "Organizations should inventory potentially affected products, review the original advisory, and monitor for credible exploitation evidence.",
-      "affected_products": [],
-      "affected_vendors": [],
-      "cves": [
-        "CVE-2026-117672"
-      ],
-      "cvss_score": 3.1,
-      "known_exploited": false,
-      "active_exploitation": false,
-      "patch_available": false,
-      "vendor_advisory_url": null,
-      "mitre_techniques": [],
-      "tags": [
-        "CVE"
-      ],
-      "importance_score": 24,
-      "score_breakdown": [
-        {
-          "signal": "Critical infrastructure",
-          "points": 12
-        },
-        {
-          "signal": "Government advisory",
-          "points": 8
-        },
-        {
-          "signal": "CVE cited",
-          "points": 4
-        }
-      ],
-      "related_sources": []
-    },
-    {
-      "id": "18015ed04b3dbb6c",
-      "title": "CEFALY Connected",
-      "source": "CISA Cybersecurity Advisories",
-      "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01",
-      "published_at": "2026-12-08T12:00:00+00:00",
-      "collected_at": "2026-12-09T00:30:55.803783+00:00",
-      "category": "Critical Vulnerabilities",
-      "severity": "Medium",
-      "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to either take control of the active connection or impersonate a legitimate device.",
-      "why_it_matters": "Organizations should inventory potentially affected products, review the original advisory, and monitor for credible exploitation evidence.",
-      "affected_products": [],
-      "affected_vendors": [],
-      "cves": [
-        "CVE-2026-3414"
-      ],
-      "cvss_score": 3.1,
-      "known_exploited": false,
-      "active_exploitation": false,
-      "patch_available": false,
-      "vendor_advisory_url": null,
-      "mitre_techniques": [],
-      "tags": [
-        "CVE"
-      ],
-      "importance_score": 24,
-      "score_breakdown": [
-        {
-          "signal": "Critical infrastructure",
-          "points": 12
-        },
-        {
-          "signal": "Government advisory",
-          "points": 8
-        },
-        {
-          "signal": "CVE cited",
-          "points": 4
-        }
-      ],
-      "related_sources": []
-    },
-    {
-      "id": "a7b11cc482d5eed3",
-      "title": "Siemens Mendix Runtime",
-      "source": "CISA Cybersecurity Advisories",
-      "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-09",
-      "published_at": "2026-12-08T12:00:00+00:00",
-      "collected_at": "2026-12-09T00:30:55.805159+00:00",
-      "category": "Critical Vulnerabilities",
-      "severity": "Medium",
-      "summary": "View CSAF Summary The products listed below contain a session management vulnerability that could allow a deactivated user to continue using an existing session to access and modify data within their previously granted permissions.",
-      "why_it_matters": "Organizations should inventory potentially affected products, review the original advisory, and monitor for credible exploitation evidence.",
-      "affected_products": [],
-      "affected_vendors": [],
-      "cves": [
-        "CVE-2026-135278"
-      ],
-      "cvss_score": null,
-      "known_exploited": false,
-      "active_exploitation": false,
-      "patch_available": false,
-      "vendor_advisory_url": null,
-      "mitre_techniques": [],
-      "tags": [
-        "CVE"
-      ],
-      "importance_score": 24,
-      "score_breakdown": [
-        {
-          "signal": "Critical infrastructure",
-          "points": 12
-        },
-        {
-          "signal": "Government advisory",
-          "points": 8
-        },
-        {
-          "signal": "CVE cited",
-          "points": 4
-        }
-      ],
-      "related_sources": []
-    },
-    {
-      "id": "30859d0c96536c9a",
-      "title": "Siemens Industrial Edge",
-      "source": "CISA Cybersecurity Advisories",
-      "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-06",
-      "published_at": "2026-12-08T12:00:00+00:00",
-      "collected_at": "2026-12-09T00:30:55.805526+00:00",
-      "category": "Critical Vulnerabilities",
-      "severity": "Medium",
-      "summary": "View CSAF Summary Siemens is currently assessing the impact of NGINX2Root (CVE-2026-123007, CVE-2026-123633, CVE-2026-123634, CVE-2026-121810, CVE-2026-113425) on Industrial Edge.",
-      "why_it_matters": "Organizations should inventory potentially affected products, review the original advisory, and monitor for credible exploitation evidence.",
-      "affected_products": [],
-      "affected_vendors": [],
-      "cves": [
-        "CVE-2026-113425",
-        "CVE-2026-121810",
-        "CVE-2026-123007",
-        "CVE-2026-123633",
-        "CVE-2026-123634"
-      ],
-      "cvss_score": null,
-      "known_exploited": false,
-      "active_exploitation": false,
-      "patch_available": false,
-      "vendor_advisory_url": null,
-      "mitre_techniques": [],
-      "tags": [
-        "CVE"
-      ],
-      "importance_score": 24,
-      "score_breakdown": [
-        {
-          "signal": "Critical infrastructure",
-          "points": 12
-        },
-        {
-          "signal": "Government advisory",
-          "points": 8
-        },
-        {
-          "signal": "CVE cited",
-          "points": 4
-        }
-      ],
-      "related_sources": []
-    },
-    {
-      "id": "22a8a809bdd67cef",
-      "title": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
-      "source": "BleepingComputer",
-      "source_url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
-      "published_at": "2026-12-08T19:03:53+00:00",
-      "collected_at": "2026-12-09T00:30:54.784897+00:00",
-      "category": "Active Exploitation",
-      "severity": "Medium",
-      "summary": "Today is Microsoft's December 2026 Patch Tuesday, with security updates addressing a record-breaking 1,541 vulnerabilities, including two publicly disclosed flaws and two zero-days exploited in attacks.",
+      "summary": "Ivanti, SAP, and WatchGuard released patches yesterday for critical flaws in their enterprise software and firewalls, including three rated a maximum 10.0 on the CVSS scale that need no login to exploit.",
       "why_it_matters": "Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.",
       "affected_products": [],
       "affected_vendors": [],
       "cves": [],
-      "cvss_score": null,
+      "cvss_score": 10.0,
       "known_exploited": false,
       "active_exploitation": false,
       "patch_available": true,
       "vendor_advisory_url": null,
       "mitre_techniques": [],
-      "tags": [
-        "Zero-Day"
-      ],
+      "tags": [],
       "importance_score": 22,
       "score_breakdown": [
         {
-          "signal": "Zero-day",
+          "signal": "Critical CVSS",
           "points": 18
         },
         {
@@ -488,15 +197,45 @@
       "related_sources": []
     },
     {
-      "id": "d96329d2abacc27e",
-      "title": "Microsoft’s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day",
+      "id": "2f203a3eca681275",
+      "title": "Hackers Target Ivanti ITSM a Day After Max-Severity Flaw Comes to Light",
       "source": "SecurityWeek",
-      "source_url": "https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/",
-      "published_at": "2026-12-08T18:58:50+00:00",
-      "collected_at": "2026-12-09T00:30:55.133528+00:00",
+      "source_url": "https://www.securityweek.com/hackers-target-ivanti-itsm-a-day-after-max-severity-flaw-comes-to-light/",
+      "published_at": "2026-12-09T14:23:45+00:00",
+      "collected_at": "2026-12-10T04:52:25.864055+00:00",
+      "category": "General Cybersecurity",
+      "severity": "Medium",
+      "summary": "A honeypot captured an Ivanti ITSM exploit attempt a day after a CVSS 10 flaw was disclosed, but the targeted bug remains unclear.",
+      "why_it_matters": "Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.",
+      "affected_products": [],
+      "affected_vendors": [],
+      "cves": [],
+      "cvss_score": 10.0,
+      "known_exploited": false,
+      "active_exploitation": false,
+      "patch_available": false,
+      "vendor_advisory_url": null,
+      "mitre_techniques": [],
+      "tags": [],
+      "importance_score": 18,
+      "score_breakdown": [
+        {
+          "signal": "Critical CVSS",
+          "points": 18
+        }
+      ],
+      "related_sources": []
+    },
+    {
+      "id": "33f6785d4735a95c",
+      "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+      "source": "Krebs on Security",
+      "source_url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+      "published_at": "2026-12-09T00:42:14+00:00",
+      "collected_at": "2026-12-10T04:52:25.703973+00:00",
       "category": "Active Exploitation",
       "severity": "Medium",
-      "summary": "Two of the vulnerabilities fixed with the latest Patch Tuesday updates have been publicly disclosed.",
+      "summary": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond.",
       "why_it_matters": "Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.",
       "affected_products": [],
       "affected_vendors": [],
@@ -520,47 +259,83 @@
       "related_sources": []
     },
     {
-      "id": "607006a094eef4ce",
-      "title": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
-      "source": "BleepingComputer",
-      "source_url": "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/",
-      "published_at": "2026-12-08T15:01:11+00:00",
-      "collected_at": "2026-12-09T00:30:54.785469+00:00",
-      "category": "Active Exploitation",
-      "severity": "Medium",
-      "summary": "Zero-day attacks leave managed service providers scrambling to protect client environments when no vendor patch is available.",
-      "why_it_matters": "Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.",
-      "affected_products": [],
-      "affected_vendors": [],
-      "cves": [],
-      "cvss_score": null,
-      "known_exploited": false,
-      "active_exploitation": false,
-      "patch_available": false,
-      "vendor_advisory_url": null,
-      "mitre_techniques": [],
-      "tags": [
-        "Zero-Day"
-      ],
-      "importance_score": 18,
-      "score_breakdown": [
-        {
-          "signal": "Zero-day",
-          "points": 18
-        }
-      ],
-      "related_sources": []
-    },
-    {
-      "id": "b0cc228482dbf093",
-      "title": "5 AI Attacks of 2026: What to Test on Your Website Now",
+      "id": "180c455b0154719c",
+      "title": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
       "source": "The Hacker News",
-      "source_url": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
-      "published_at": "2026-12-08T11:39:46+00:00",
-      "collected_at": "2026-12-09T00:30:54.581279+00:00",
-      "category": "Active Exploitation",
+      "source_url": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
+      "published_at": "2026-12-09T14:54:01+00:00",
+      "collected_at": "2026-12-10T04:52:25.437203+00:00",
+      "category": "Critical Vulnerabilities",
       "severity": "Medium",
-      "summary": "TL;DR AI agents did real operational work in 2026.",
+      "summary": "A flaw in the GNU C Library (glibc) that has existed since November 2000 could allow a local attacker to gain elevated privileges through setuid programs, the library's maintainers disclosed yesterday.",
+      "why_it_matters": "Organizations should inventory potentially affected products, review the original advisory, and monitor for credible exploitation evidence.",
+      "affected_products": [],
+      "affected_vendors": [],
+      "cves": [
+        "CVE-2026-136270"
+      ],
+      "cvss_score": 7.8,
+      "known_exploited": false,
+      "active_exploitation": false,
+      "patch_available": false,
+      "vendor_advisory_url": null,
+      "mitre_techniques": [],
+      "tags": [
+        "CVE"
+      ],
+      "importance_score": 14,
+      "score_breakdown": [
+        {
+          "signal": "High CVSS",
+          "points": 10
+        },
+        {
+          "signal": "CVE cited",
+          "points": 4
+        }
+      ],
+      "related_sources": []
+    },
+    {
+      "id": "be42a82a217addd4",
+      "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
+      "source": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
+      "published_at": "2026-12-09T17:28:54+00:00",
+      "collected_at": "2026-12-10T04:52:25.436979+00:00",
+      "category": "Nation-State Activity",
+      "severity": "Low",
+      "summary": "Cybersecurity researchers have disclosed details of a cyber espionage campaign targeting energy, defense, government, and aviation organizations across Central Asia and the Caucasus.",
+      "why_it_matters": "Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.",
+      "affected_products": [],
+      "affected_vendors": [],
+      "cves": [],
+      "cvss_score": null,
+      "known_exploited": false,
+      "active_exploitation": false,
+      "patch_available": false,
+      "vendor_advisory_url": null,
+      "mitre_techniques": [],
+      "tags": [],
+      "importance_score": 12,
+      "score_breakdown": [
+        {
+          "signal": "Nation-state activity",
+          "points": 12
+        }
+      ],
+      "related_sources": []
+    },
+    {
+      "id": "e8f6b91cd5774079",
+      "title": "Emperador ransomware uses new SystemKiller tool to disable security",
+      "source": "BleepingComputer",
+      "source_url": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
+      "published_at": "2026-12-09T11:00:00+00:00",
+      "collected_at": "2026-12-10T04:52:25.568189+00:00",
+      "category": "Ransomware",
+      "severity": "Low",
+      "summary": "A relatively new ransomware group called Emperador is using a Microsoft-signed, custom tool called SystemKiller that can disable security products from 30 vendors before encrypting files.",
       "why_it_matters": "Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.",
       "affected_products": [],
       "affected_vendors": [],
@@ -572,27 +347,27 @@
       "vendor_advisory_url": null,
       "mitre_techniques": [],
       "tags": [
-        "Zero-Day"
+        "Ransomware"
       ],
-      "importance_score": 18,
+      "importance_score": 12,
       "score_breakdown": [
         {
-          "signal": "Zero-day",
-          "points": 18
+          "signal": "Ransomware",
+          "points": 12
         }
       ],
       "related_sources": []
     },
     {
-      "id": "21a118af5a7fd0cb",
-      "title": "Australia Post discloses data breach affecting 5 million customers",
-      "source": "BleepingComputer",
-      "source_url": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/",
-      "published_at": "2026-12-08T09:57:06+00:00",
-      "collected_at": "2026-12-09T00:30:54.785771+00:00",
+      "id": "b3099ce5ce0aff1c",
+      "title": "Australia Post Data Breach Impacts 5.3 Million People",
+      "source": "SecurityWeek",
+      "source_url": "https://www.securityweek.com/australia-post-data-breach-impacts-5-3-million-people/",
+      "published_at": "2026-12-09T13:59:31+00:00",
+      "collected_at": "2026-12-10T04:52:25.864230+00:00",
       "category": "Data Breaches",
       "severity": "Low",
-      "summary": "Australia Post has disclosed a data breach after attackers stole the data of 5 million customers and 335,000 current and former employees.",
+      "summary": "The hackers accessed personal, contact, and employment information, but no banking or credit card details.",
       "why_it_matters": "Potentially affected organizations and individuals should follow confirmed notifications, review exposed-data risk, and strengthen monitoring for follow-on fraud or credential abuse.",
       "affected_products": [],
       "affected_vendors": [],
@@ -616,45 +391,49 @@
       "related_sources": []
     },
     {
-      "id": "32abeb0b4bac1e4b",
-      "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
-      "source": "The Hacker News",
-      "source_url": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
-      "published_at": "2026-12-08T16:41:03+00:00",
-      "collected_at": "2026-12-09T00:30:54.580740+00:00",
-      "category": "AI Security",
+      "id": "c9e11de9164cd187",
+      "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
+      "source": "BleepingComputer",
+      "source_url": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
+      "published_at": "2026-12-09T15:52:58+00:00",
+      "collected_at": "2026-12-10T04:52:25.567731+00:00",
+      "category": "Critical Vulnerabilities",
       "severity": "Low",
-      "summary": "Cybersecurity researchers have disclosed details of an indirect prompt injection (IDPI) campaign spanning 531 domains that transmits Git repository data from a developer machine to a third-party domain.",
-      "why_it_matters": "Security and technology teams should assess the development for changes to model risk, data handling, access controls, and their existing AI governance.",
+      "summary": "A new vulnerability dubbed IIS2Bleed (CVE-2026-145705) in Microsoft Windows allows unauthenticated remote attackers to read server memory and steal sensitive data, potentially leading to remote code execution (RCE) under certain IIS/ASP.NET configurations.",
+      "why_it_matters": "Organizations should inventory potentially affected products, review the original advisory, and monitor for credible exploitation evidence.",
       "affected_products": [],
       "affected_vendors": [],
-      "cves": [],
+      "cves": [
+        "CVE-2026-145705"
+      ],
       "cvss_score": null,
       "known_exploited": false,
       "active_exploitation": false,
       "patch_available": false,
       "vendor_advisory_url": null,
       "mitre_techniques": [],
-      "tags": [],
-      "importance_score": 8,
+      "tags": [
+        "CVE"
+      ],
+      "importance_score": 4,
       "score_breakdown": [
         {
-          "signal": "AI security relevance",
-          "points": 8
+          "signal": "CVE cited",
+          "points": 4
         }
       ],
       "related_sources": []
     },
     {
-      "id": "6af1902a10934520",
-      "title": "Microsoft releases Windows 10 KB5134642 extended security update",
+      "id": "2cac1da9bf1daa2f",
+      "title": "SAP patches max severity flaws in Commerce Cloud, API Gateway",
       "source": "BleepingComputer",
-      "source_url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/",
-      "published_at": "2026-12-08T19:55:16+00:00",
-      "collected_at": "2026-12-09T00:30:54.784580+00:00",
-      "category": "General Cybersecurity",
+      "source_url": "https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/",
+      "published_at": "2026-12-09T08:25:38+00:00",
+      "collected_at": "2026-12-10T04:52:25.568758+00:00",
+      "category": "Cloud Security",
       "severity": "Low",
-      "summary": "Microsoft released the Windows 10 KB5134642 extended security update, which includes this month's December 2026 Patch Tuesday fixes and a few bug fixes and security changes.",
+      "summary": "SAP released its December security updates with patches for 24 vulnerabilities, including two maximum-severity issues affecting its Commerce Cloud software and Kyma API Gateway.",
       "why_it_matters": "Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.",
       "affected_products": [],
       "affected_vendors": [],
@@ -676,49 +455,90 @@
       "related_sources": []
     },
     {
-      "id": "cb0be675e5d0824c",
-      "title": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
-      "source": "The Hacker News",
-      "source_url": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
-      "published_at": "2026-12-08T11:20:18+00:00",
-      "collected_at": "2026-12-09T00:30:54.581449+00:00",
-      "category": "Critical Vulnerabilities",
+      "id": "3fc67faed671041e",
+      "title": "HashiCorp confirms Terraform cloud breach, suspends services",
+      "source": "BleepingComputer",
+      "source_url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
+      "published_at": "2026-12-09T23:05:10+00:00",
+      "collected_at": "2026-12-10T04:52:25.567258+00:00",
+      "category": "General Cybersecurity",
       "severity": "Low",
-      "summary": "A nine-year-old flaw in the Linux kernel allows an unprivileged local user to take over a TCP port that another user's service is listening on, so new connections intended for that service reach the attacker instead.",
-      "why_it_matters": "Organizations should inventory potentially affected products, review the original advisory, and monitor for credible exploitation evidence.",
+      "summary": "IBM subsidiary HashiCorp has suspended its HCP Terraform cloud services after discovering that attackers gained unauthorized access to the environment, as the company continues to investigate a security breach disclosed earlier this week.",
+      "why_it_matters": "Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.",
       "affected_products": [],
       "affected_vendors": [],
-      "cves": [
-        "CVE-2026-143532"
-      ],
+      "cves": [],
       "cvss_score": null,
       "known_exploited": false,
       "active_exploitation": false,
       "patch_available": false,
       "vendor_advisory_url": null,
       "mitre_techniques": [],
-      "tags": [
-        "CVE"
-      ],
-      "importance_score": 4,
-      "score_breakdown": [
-        {
-          "signal": "CVE cited",
-          "points": 4
-        }
-      ],
+      "tags": [],
+      "importance_score": 0,
+      "score_breakdown": [],
       "related_sources": []
     },
     {
-      "id": "035f724d84246441",
-      "title": "Data centers can produce pollution that is detectable from space, MIT study finds",
+      "id": "b002c16f890f4bcf",
+      "title": "The Hidden Cost of Bias in Cybersecurity",
+      "source": "SecurityWeek",
+      "source_url": "https://www.securityweek.com/the-hidden-cost-of-bias-in-cybersecurity/",
+      "published_at": "2026-12-09T23:00:00+00:00",
+      "collected_at": "2026-12-10T04:52:25.863887+00:00",
+      "category": "Critical Vulnerabilities",
+      "severity": "Low",
+      "summary": "Incomplete telemetry, untested controls, and headline-driven priorities can give security teams false confidence and divert resources from the risks their organizations actually face.",
+      "why_it_matters": "Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.",
+      "affected_products": [],
+      "affected_vendors": [],
+      "cves": [],
+      "cvss_score": null,
+      "known_exploited": false,
+      "active_exploitation": false,
+      "patch_available": false,
+      "vendor_advisory_url": null,
+      "mitre_techniques": [],
+      "tags": [],
+      "importance_score": 0,
+      "score_breakdown": [],
+      "related_sources": []
+    },
+    {
+      "id": "24af17d4f6e9c01a",
+      "title": "Try your Google AI Ultra plan in eligible coding agents",
+      "source": "Google AI",
+      "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "published_at": "2026-12-09T22:30:00+00:00",
+      "collected_at": "2026-12-10T04:52:27.084098+00:00",
+      "category": "Critical Vulnerabilities",
+      "severity": "Low",
+      "summary": "Minimal editorial banner showing the Gemini spark alongside Google AI Ultra, the line Use Gemini 4 directly in participating coding agents, and chips for Amp Code, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+      "why_it_matters": "Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.",
+      "affected_products": [],
+      "affected_vendors": [],
+      "cves": [],
+      "cvss_score": null,
+      "known_exploited": false,
+      "active_exploitation": false,
+      "patch_available": false,
+      "vendor_advisory_url": null,
+      "mitre_techniques": [],
+      "tags": [],
+      "importance_score": 0,
+      "score_breakdown": [],
+      "related_sources": []
+    },
+    {
+      "id": "f2c9b733f7560e35",
+      "title": "Tackling society’s biggest challenges with interdisciplinary expertise",
       "source": "MIT News AI",
-      "source_url": "https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208",
-      "published_at": "2026-12-09T19:20:00+00:00",
-      "collected_at": "2026-12-09T00:30:56.189553+00:00",
+      "source_url": "https://news.mit.edu/2026/tackling-biggest-challenges-with-interdisciplinary-expertise-1209",
+      "published_at": "2026-12-09T22:15:00+00:00",
+      "collected_at": "2026-12-10T04:52:26.746654+00:00",
       "category": "Artificial Intelligence",
       "severity": "Low",
-      "summary": "Engineers used satellite observations to show a significant spike in nitrogen oxide emissions from a major data center in the U.S.",
+      "summary": "At an event marking 10 years of the Social and Engineering Systems PhD program, attendees reflected on the program’s beginnings, explored research, and looked to the future.",
       "why_it_matters": "Security and technology teams should assess the development for changes to model risk, data handling, access controls, and their existing AI governance.",
       "affected_products": [],
       "affected_vendors": [],
@@ -735,15 +555,40 @@
       "related_sources": []
     },
     {
-      "id": "433d32e698ddc97a",
-      "title": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
+      "id": "e796232c43d6b382",
+      "title": "Bare metal host Latitude.sh breach led to customer server hacks",
       "source": "BleepingComputer",
-      "source_url": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
-      "published_at": "2026-12-08T22:56:57+00:00",
-      "collected_at": "2026-12-09T00:30:54.783962+00:00",
+      "source_url": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
+      "published_at": "2026-12-09T20:57:15+00:00",
+      "collected_at": "2026-12-10T04:52:25.567430+00:00",
+      "category": "General Cybersecurity",
+      "severity": "Low",
+      "summary": "Cloud infrastructure provider Latitude.sh was hit by a cyberattack that caused service disruption to the management platform and virtual machines.",
+      "why_it_matters": "Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.",
+      "affected_products": [],
+      "affected_vendors": [],
+      "cves": [],
+      "cvss_score": null,
+      "known_exploited": false,
+      "active_exploitation": false,
+      "patch_available": false,
+      "vendor_advisory_url": null,
+      "mitre_techniques": [],
+      "tags": [],
+      "importance_score": 0,
+      "score_breakdown": [],
+      "related_sources": []
+    },
+    {
+      "id": "671702f3fca85e44",
+      "title": "ClickFix attacks install OpenCode AI agent to steal victim’s data",
+      "source": "BleepingComputer",
+      "source_url": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/",
+      "published_at": "2026-12-09T20:11:08+00:00",
+      "collected_at": "2026-12-10T04:52:25.567583+00:00",
       "category": "Artificial Intelligence",
       "severity": "Low",
-      "summary": "Anthropic has introduced new safeguards and updated its usage policy to prevent its Claude AI models from developing new methods to break widely used cryptography, amid growing concerns over a reported weakness in elliptic curve cryptography (ECC).",
+      "summary": "A ClickFix campaign targeting cryptocurrency users abuses the legitimate OpenCode app to deliver malicious instructions to AI agents through scripts installed on compromised Windows systems.",
       "why_it_matters": "Security and technology teams should assess the development for changes to model risk, data handling, access controls, and their existing AI governance.",
       "affected_products": [],
       "affected_vendors": [],
@@ -754,24 +599,72 @@
       "patch_available": false,
       "vendor_advisory_url": null,
       "mitre_techniques": [],
-      "tags": [
-        "AI"
-      ],
+      "tags": [],
       "importance_score": 0,
       "score_breakdown": [],
       "related_sources": []
     },
     {
-      "id": "f74b2f751269db8a",
-      "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
-      "source": "BleepingComputer",
-      "source_url": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
-      "published_at": "2026-12-08T22:26:09+00:00",
-      "collected_at": "2026-12-09T00:30:54.784132+00:00",
-      "category": "Critical Vulnerabilities",
+      "id": "9aaa3714ce73d712",
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "published_at": "2026-12-09T18:00:00+00:00",
+      "collected_at": "2026-12-10T04:52:27.607729+00:00",
+      "category": "Artificial Intelligence",
       "severity": "Low",
-      "summary": "A threat actor using an LLM-assisted attack framework compromised three organizations running Apereo Central Authentication Service (CAS), an open-source single sign-on (SSO) solution.",
-      "why_it_matters": "Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.",
+      "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+      "why_it_matters": "Security and technology teams should assess the development for changes to model risk, data handling, access controls, and their existing AI governance.",
+      "affected_products": [],
+      "affected_vendors": [],
+      "cves": [],
+      "cvss_score": null,
+      "known_exploited": false,
+      "active_exploitation": false,
+      "patch_available": false,
+      "vendor_advisory_url": null,
+      "mitre_techniques": [],
+      "tags": [],
+      "importance_score": 0,
+      "score_breakdown": [],
+      "related_sources": []
+    },
+    {
+      "id": "68198ff7b36f8691",
+      "title": "We’re co-designing an AI research assistant for policymakers.",
+      "source": "Google AI",
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+      "published_at": "2026-12-09T17:00:00+00:00",
+      "collected_at": "2026-12-10T04:52:27.084302+00:00",
+      "category": "Artificial Intelligence",
+      "severity": "Low",
+      "summary": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa.",
+      "why_it_matters": "Security and technology teams should assess the development for changes to model risk, data handling, access controls, and their existing AI governance.",
+      "affected_products": [],
+      "affected_vendors": [],
+      "cves": [],
+      "cvss_score": null,
+      "known_exploited": false,
+      "active_exploitation": false,
+      "patch_available": false,
+      "vendor_advisory_url": null,
+      "mitre_techniques": [],
+      "tags": [],
+      "importance_score": 0,
+      "score_breakdown": [],
+      "related_sources": []
+    },
+    {
+      "id": "4af3138970a9b15c",
+      "title": "An AI sensor can tell from thin air when someone is taking an antidepressant",
+      "source": "MIT News AI",
+      "source_url": "https://news.mit.edu/2026/ai-sensor-can-tell-when-someone-takes-an-antidepressant-1209",
+      "published_at": "2026-12-09T16:25:00+00:00",
+      "collected_at": "2026-12-10T04:52:26.746901+00:00",
+      "category": "Artificial Intelligence",
+      "severity": "Low",
+      "summary": "An AI model from MIT CSAIL detects signs of antidepressant use from breathing during sleep, which could help clinicians spot a lapse in treatment before symptoms return.",
+      "why_it_matters": "Security and technology teams should assess the development for changes to model risk, data handling, access controls, and their existing AI governance.",
       "affected_products": [],
       "affected_vendors": [],
       "cves": [],
