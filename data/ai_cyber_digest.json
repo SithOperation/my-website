@@ -1,50 +1,50 @@
 {
-  "generated_at": "2026-12-22T20:09:18.148381+00:00",
+  "generated_at": "2026-12-23T19:46:01.075320+00:00",
   "source_count": 8,
   "sources_succeeded": 6,
-  "articles_collected": 34,
-  "articles_after_deduplication": 32,
+  "articles_collected": 31,
+  "articles_after_deduplication": 30,
   "stories_published": 20,
-  "critical_count": 0,
-  "high_count": 1,
-  "medium_count": 1,
-  "low_count": 18,
+  "critical_count": 1,
+  "high_count": 0,
+  "medium_count": 3,
+  "low_count": 16,
   "source_status": [
     {
       "source": "The Hacker News",
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "status": "success",
-      "articles": 10
+      "articles": 12
     },
     {
       "source": "BleepingComputer",
       "url": "https://www.bleepingcomputer.com/feed/",
       "status": "success",
-      "articles": 8
+      "articles": 9
     },
     {
       "source": "Krebs on Security",
       "url": "https://krebsonsecurity.com/feed/",
-      "status": "success",
-      "articles": 1
+      "status": "no_new_articles",
+      "articles": 0
     },
     {
       "source": "SecurityWeek",
       "url": "https://www.securityweek.com/feed/",
       "status": "success",
-      "articles": 10
+      "articles": 5
     },
     {
       "source": "CISA Cybersecurity Advisories",
       "url": "https://www.cisa.gov/cybersecurity-advisories/all.xml",
-      "status": "no_new_articles",
-      "articles": 0
+      "status": "success",
+      "articles": 2
     },
     {
       "source": "MIT News AI",
       "url": "https://news.mit.edu/rss/topic/artificial-intelligence2",
       "status": "success",
-      "articles": 1
+      "articles": 2
     },
     {
       "source": "Google AI",
@@ -56,45 +56,55 @@
       "source": "OpenAI News",
       "url": "https://openai.com/news/rss.xml",
       "status": "success",
-      "articles": 4
+      "articles": 1
     }
   ],
   "stories": [
     {
-      "id": "1275d9a358d9f7db",
-      "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
-      "source": "The Hacker News",
-      "source_url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
-      "published_at": "2026-12-22T02:39:40+00:00",
-      "collected_at": "2026-12-22T20:09:14.966281+00:00",
+      "id": "c231f62fa3408ae2",
+      "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+      "source": "CISA Cybersecurity Advisories",
+      "source_url": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+      "published_at": "2026-12-23T12:00:00+00:00",
+      "collected_at": "2026-12-23T19:46:00.323260+00:00",
       "category": "Active Exploitation",
-      "severity": "High",
-      "summary": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks.",
-      "why_it_matters": "Organizations should inventory potentially affected products, review the original advisory, and monitor for credible exploitation evidence.",
+      "severity": "Critical",
+      "summary": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation.",
+      "why_it_matters": "Defenders should treat this as an immediate exposure-management priority, confirm whether affected systems are internet-facing, review available indicators, and apply verified vendor mitigations or updates.",
       "affected_products": [],
       "affected_vendors": [],
       "cves": [
-        "CVE-2026-145459"
+        "CVE-2026-125615",
+        "CVE-2026-144980",
+        "CVE-2026-156441",
+        "CVE-2026-156442"
       ],
-      "cvss_score": 7.0,
-      "known_exploited": false,
-      "active_exploitation": false,
-      "patch_available": false,
+      "cvss_score": null,
+      "known_exploited": true,
+      "active_exploitation": true,
+      "patch_available": true,
       "vendor_advisory_url": null,
       "mitre_techniques": [],
       "tags": [
-        "CVE",
-        "Zero-Day"
+        "CVE"
       ],
-      "importance_score": 32,
+      "importance_score": 61,
       "score_breakdown": [
         {
-          "signal": "Zero-day",
-          "points": 18
+          "signal": "Active exploitation",
+          "points": 25
         },
         {
-          "signal": "High CVSS",
-          "points": 10
+          "signal": "CISA KEV",
+          "points": 20
+        },
+        {
+          "signal": "Government advisory",
+          "points": 8
+        },
+        {
+          "signal": "Patch available",
+          "points": 4
         },
         {
           "signal": "CVE cited",
@@ -103,21 +113,21 @@
       ],
       "related_sources": [
         {
-          "source": "SecurityWeek",
-          "source_url": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/"
+          "source": "CISA Cybersecurity Advisories",
+          "source_url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog"
         }
       ]
     },
     {
-      "id": "274032c4af2c78e3",
-      "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
+      "id": "3380de9b3fc1eca4",
+      "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
       "source": "BleepingComputer",
-      "source_url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
-      "published_at": "2026-12-22T10:05:05+00:00",
-      "collected_at": "2026-12-22T20:09:15.041424+00:00",
+      "source_url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+      "published_at": "2026-12-23T09:34:17+00:00",
+      "collected_at": "2026-12-23T19:45:59.072344+00:00",
       "category": "Active Exploitation",
       "severity": "Medium",
-      "summary": "Apple has released security updates to fix a high-severity zero-day flaw exploited in \"extremely sophisticated\" targeted attacks against iOS devices.",
+      "summary": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild.",
       "why_it_matters": "Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.",
       "affected_products": [],
       "affected_vendors": [],
@@ -125,252 +135,226 @@
       "cvss_score": null,
       "known_exploited": false,
       "active_exploitation": false,
-      "patch_available": true,
+      "patch_available": false,
       "vendor_advisory_url": null,
       "mitre_techniques": [],
       "tags": [
         "Zero-Day"
       ],
-      "importance_score": 22,
+      "importance_score": 18,
       "score_breakdown": [
         {
           "signal": "Zero-day",
           "points": 18
-        },
+        }
+      ],
+      "related_sources": []
+    },
+    {
+      "id": "4e0e490dcdf305e3",
+      "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
+      "source": "SecurityWeek",
+      "source_url": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/",
+      "published_at": "2026-12-23T09:22:29+00:00",
+      "collected_at": "2026-12-23T19:45:59.321172+00:00",
+      "category": "Active Exploitation",
+      "severity": "Medium",
+      "summary": "The sandbox escape could allow remote, unauthenticated attackers to execute arbitrary code on affected instances.",
+      "why_it_matters": "Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.",
+      "affected_products": [],
+      "affected_vendors": [],
+      "cves": [],
+      "cvss_score": null,
+      "known_exploited": false,
+      "active_exploitation": false,
+      "patch_available": false,
+      "vendor_advisory_url": null,
+      "mitre_techniques": [],
+      "tags": [
+        "Zero-Day"
+      ],
+      "importance_score": 18,
+      "score_breakdown": [
         {
-          "signal": "Patch available",
+          "signal": "Zero-day",
+          "points": 18
+        }
+      ],
+      "related_sources": []
+    },
+    {
+      "id": "354ea8b7c838607a",
+      "title": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
+      "source": "SecurityWeek",
+      "source_url": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/",
+      "published_at": "2026-12-23T06:47:22+00:00",
+      "collected_at": "2026-12-23T19:45:59.321313+00:00",
+      "category": "Active Exploitation",
+      "severity": "Medium",
+      "summary": "The cybersecurity firm has patched three HX appliance flaws, but it’s unclear how many of them were exploited before fixes arrived.",
+      "why_it_matters": "Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.",
+      "affected_products": [],
+      "affected_vendors": [],
+      "cves": [],
+      "cvss_score": null,
+      "known_exploited": false,
+      "active_exploitation": false,
+      "patch_available": false,
+      "vendor_advisory_url": null,
+      "mitre_techniques": [],
+      "tags": [
+        "Zero-Day"
+      ],
+      "importance_score": 18,
+      "score_breakdown": [
+        {
+          "signal": "Zero-day",
+          "points": 18
+        }
+      ],
+      "related_sources": []
+    },
+    {
+      "id": "a47d002bb0a2e760",
+      "title": "Game marketplace itch.io discloses data breach affecting early users",
+      "source": "BleepingComputer",
+      "source_url": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
+      "published_at": "2026-12-23T13:54:39+00:00",
+      "collected_at": "2026-12-23T19:45:59.072210+00:00",
+      "category": "Data Breaches",
+      "severity": "Low",
+      "summary": "Indie game marketplace itch.io disclosed a data breach after hackers stole information on accounts registered before April 2015 and website source code from an older server.",
+      "why_it_matters": "Potentially affected organizations and individuals should follow confirmed notifications, review exposed-data risk, and strengthen monitoring for follow-on fraud or credential abuse.",
+      "affected_products": [],
+      "affected_vendors": [],
+      "cves": [],
+      "cvss_score": null,
+      "known_exploited": false,
+      "active_exploitation": false,
+      "patch_available": false,
+      "vendor_advisory_url": null,
+      "mitre_techniques": [],
+      "tags": [
+        "Data Breach"
+      ],
+      "importance_score": 10,
+      "score_breakdown": [
+        {
+          "signal": "Major data exposure",
+          "points": 10
+        }
+      ],
+      "related_sources": []
+    },
+    {
+      "id": "0abda17ccc7f5005",
+      "title": "Financial services giant Voya discloses data breach affecting advisors",
+      "source": "BleepingComputer",
+      "source_url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
+      "published_at": "2026-12-23T10:40:05+00:00",
+      "collected_at": "2026-12-23T19:45:59.072277+00:00",
+      "category": "Data Breaches",
+      "severity": "Low",
+      "summary": "American financial services company Voya Financial disclosed a data breach after attackers breached its online portals and stole the personal information of thousands of financial advisors.",
+      "why_it_matters": "Potentially affected organizations and individuals should follow confirmed notifications, review exposed-data risk, and strengthen monitoring for follow-on fraud or credential abuse.",
+      "affected_products": [],
+      "affected_vendors": [],
+      "cves": [],
+      "cvss_score": null,
+      "known_exploited": false,
+      "active_exploitation": false,
+      "patch_available": false,
+      "vendor_advisory_url": null,
+      "mitre_techniques": [],
+      "tags": [
+        "Data Breach"
+      ],
+      "importance_score": 10,
+      "score_breakdown": [
+        {
+          "signal": "Major data exposure",
+          "points": 10
+        }
+      ],
+      "related_sources": []
+    },
+    {
+      "id": "559375bedc0962f3",
+      "title": "Voya Financial Discloses Data Breach Impacting Thousands",
+      "source": "SecurityWeek",
+      "source_url": "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/",
+      "published_at": "2026-12-23T09:15:10+00:00",
+      "collected_at": "2026-12-23T19:45:59.321239+00:00",
+      "category": "Data Breaches",
+      "severity": "Low",
+      "summary": "Hackers accessed two Voya portals in October and stole financial advisors’ personal data, including Social Security numbers.",
+      "why_it_matters": "Potentially affected organizations and individuals should follow confirmed notifications, review exposed-data risk, and strengthen monitoring for follow-on fraud or credential abuse.",
+      "affected_products": [],
+      "affected_vendors": [],
+      "cves": [],
+      "cvss_score": null,
+      "known_exploited": false,
+      "active_exploitation": false,
+      "patch_available": false,
+      "vendor_advisory_url": null,
+      "mitre_techniques": [],
+      "tags": [
+        "Data Breach"
+      ],
+      "importance_score": 10,
+      "score_breakdown": [
+        {
+          "signal": "Major data exposure",
+          "points": 10
+        }
+      ],
+      "related_sources": []
+    },
+    {
+      "id": "a4d4fba3af4d839c",
+      "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
+      "source": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+      "published_at": "2026-12-23T16:09:00+00:00",
+      "collected_at": "2026-12-23T19:45:58.987259+00:00",
+      "category": "Critical Vulnerabilities",
+      "severity": "Low",
+      "summary": "A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged account.",
+      "why_it_matters": "Organizations should inventory potentially affected products, review the original advisory, and monitor for credible exploitation evidence.",
+      "affected_products": [],
+      "affected_vendors": [],
+      "cves": [
+        "CVE-2026-155101"
+      ],
+      "cvss_score": null,
+      "known_exploited": false,
+      "active_exploitation": false,
+      "patch_available": false,
+      "vendor_advisory_url": null,
+      "mitre_techniques": [],
+      "tags": [
+        "CVE"
+      ],
+      "importance_score": 4,
+      "score_breakdown": [
+        {
+          "signal": "CVE cited",
           "points": 4
         }
       ],
       "related_sources": []
     },
     {
-      "id": "2b58a55869d5c2f8",
-      "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
+      "id": "fd56b5cbea44658e",
+      "title": "W3C resets all account passwords after hackers breach its systems",
       "source": "BleepingComputer",
-      "source_url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
-      "published_at": "2026-12-22T15:36:47+00:00",
-      "collected_at": "2026-12-22T20:09:15.040969+00:00",
-      "category": "Ransomware",
+      "source_url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
+      "published_at": "2026-12-23T18:33:14+00:00",
+      "collected_at": "2026-12-23T19:45:59.071967+00:00",
+      "category": "Critical Vulnerabilities",
       "severity": "Low",
-      "summary": "The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from the agency.",
+      "summary": "The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code.",
       "why_it_matters": "Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.",
-      "affected_products": [],
-      "affected_vendors": [],
-      "cves": [],
-      "cvss_score": null,
-      "known_exploited": false,
-      "active_exploitation": false,
-      "patch_available": false,
-      "vendor_advisory_url": null,
-      "mitre_techniques": [],
-      "tags": [],
-      "importance_score": 12,
-      "score_breakdown": [
-        {
-          "signal": "Ransomware",
-          "points": 12
-        }
-      ],
-      "related_sources": []
-    },
-    {
-      "id": "9cf35704c6e8993b",
-      "title": "US charges ShinyHunters members with operating BreachForums hacker forum",
-      "source": "BleepingComputer",
-      "source_url": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
-      "published_at": "2026-12-22T09:01:11+00:00",
-      "collected_at": "2026-12-22T20:09:15.041564+00:00",
-      "category": "Ransomware",
-      "severity": "Low",
-      "summary": "The US Department of Justice announced charges against two French nationals for their involvement in the ShinyHunters extortion group and for operating the BreachForums cybercrime forum.",
-      "why_it_matters": "Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.",
-      "affected_products": [],
-      "affected_vendors": [],
-      "cves": [],
-      "cvss_score": null,
-      "known_exploited": false,
-      "active_exploitation": false,
-      "patch_available": false,
-      "vendor_advisory_url": null,
-      "mitre_techniques": [],
-      "tags": [],
-      "importance_score": 12,
-      "score_breakdown": [
-        {
-          "signal": "Ransomware",
-          "points": 12
-        }
-      ],
-      "related_sources": []
-    },
-    {
-      "id": "01f3694520c7c083",
-      "title": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
-      "source": "The Hacker News",
-      "source_url": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
-      "published_at": "2026-12-22T07:33:08+00:00",
-      "collected_at": "2026-12-22T20:09:14.966132+00:00",
-      "category": "Ransomware",
-      "severity": "Low",
-      "summary": "The U.S.",
-      "why_it_matters": "Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.",
-      "affected_products": [],
-      "affected_vendors": [],
-      "cves": [],
-      "cvss_score": null,
-      "known_exploited": false,
-      "active_exploitation": false,
-      "patch_available": false,
-      "vendor_advisory_url": null,
-      "mitre_techniques": [],
-      "tags": [],
-      "importance_score": 12,
-      "score_breakdown": [
-        {
-          "signal": "Ransomware",
-          "points": 12
-        }
-      ],
-      "related_sources": []
-    },
-    {
-      "id": "b5adacb2321c57a3",
-      "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
-      "source": "Krebs on Security",
-      "source_url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
-      "published_at": "2026-12-21T23:05:56+00:00",
-      "collected_at": "2026-12-22T20:09:15.218801+00:00",
-      "category": "Ransomware",
-      "severity": "Low",
-      "summary": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group.",
-      "why_it_matters": "Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.",
-      "affected_products": [],
-      "affected_vendors": [],
-      "cves": [],
-      "cvss_score": null,
-      "known_exploited": false,
-      "active_exploitation": false,
-      "patch_available": false,
-      "vendor_advisory_url": null,
-      "mitre_techniques": [],
-      "tags": [],
-      "importance_score": 12,
-      "score_breakdown": [
-        {
-          "signal": "Ransomware",
-          "points": 12
-        }
-      ],
-      "related_sources": []
-    },
-    {
-      "id": "b9cc5193e3362cf9",
-      "title": "1 Million Email Addresses Exposed in Nestle Data Breach",
-      "source": "SecurityWeek",
-      "source_url": "https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/",
-      "published_at": "2026-12-22T12:26:58+00:00",
-      "collected_at": "2026-12-22T20:09:15.313610+00:00",
-      "category": "Data Breaches",
-      "severity": "Low",
-      "summary": "A leaked copy of Nestle’s Entra ID directory contains employee and guest information, including email addresses and names.",
-      "why_it_matters": "Potentially affected organizations and individuals should follow confirmed notifications, review exposed-data risk, and strengthen monitoring for follow-on fraud or credential abuse.",
-      "affected_products": [],
-      "affected_vendors": [],
-      "cves": [],
-      "cvss_score": null,
-      "known_exploited": false,
-      "active_exploitation": false,
-      "patch_available": false,
-      "vendor_advisory_url": null,
-      "mitre_techniques": [],
-      "tags": [
-        "Data Breach"
-      ],
-      "importance_score": 10,
-      "score_breakdown": [
-        {
-          "signal": "Major data exposure",
-          "points": 10
-        }
-      ],
-      "related_sources": []
-    },
-    {
-      "id": "c5e761caf55380e2",
-      "title": "Yazio data breach exposes personal data of 26.5 million users",
-      "source": "BleepingComputer",
-      "source_url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
-      "published_at": "2026-12-21T23:00:16+00:00",
-      "collected_at": "2026-12-22T20:09:15.041730+00:00",
-      "category": "Data Breaches",
-      "severity": "Low",
-      "summary": "Calorie-tracking app Yazio has suffered a data breach in an internal data analytics environment, exposing the personal information of more than 26 million users.",
-      "why_it_matters": "Potentially affected organizations and individuals should follow confirmed notifications, review exposed-data risk, and strengthen monitoring for follow-on fraud or credential abuse.",
-      "affected_products": [],
-      "affected_vendors": [],
-      "cves": [],
-      "cvss_score": null,
-      "known_exploited": false,
-      "active_exploitation": false,
-      "patch_available": false,
-      "vendor_advisory_url": null,
-      "mitre_techniques": [],
-      "tags": [
-        "Data Breach"
-      ],
-      "importance_score": 10,
-      "score_breakdown": [
-        {
-          "signal": "Major data exposure",
-          "points": 10
-        }
-      ],
-      "related_sources": []
-    },
-    {
-      "id": "02c455e249e08c9a",
-      "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
-      "source": "The Hacker News",
-      "source_url": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
-      "published_at": "2026-12-22T12:00:00+00:00",
-      "collected_at": "2026-12-22T20:09:14.965825+00:00",
-      "category": "AI Security",
-      "severity": "Low",
-      "summary": "Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview—a domain-specific large language model developed by its MopMonk AI research unit for offensive security, specifically engineered for authorized red-teaming, penetration testing, and automated binary and web vulnerability validation.",
-      "why_it_matters": "Security and technology teams should assess the development for changes to model risk, data handling, access controls, and their existing AI governance.",
-      "affected_products": [],
-      "affected_vendors": [],
-      "cves": [],
-      "cvss_score": null,
-      "known_exploited": false,
-      "active_exploitation": false,
-      "patch_available": false,
-      "vendor_advisory_url": null,
-      "mitre_techniques": [],
-      "tags": [
-        "AI"
-      ],
-      "importance_score": 8,
-      "score_breakdown": [
-        {
-          "signal": "AI security relevance",
-          "points": 8
-        }
-      ],
-      "related_sources": []
-    },
-    {
-      "id": "485b3725f878d0a2",
-      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "source": "OpenAI News",
-      "source_url": "https://openai.com/index/chatgpt-financial-services-updates",
-      "published_at": "2026-12-22T19:00:00+00:00",
-      "collected_at": "2026-12-22T20:09:18.059754+00:00",
-      "category": "Artificial Intelligence",
-      "severity": "Low",
-      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
-      "why_it_matters": "Security and technology teams should assess the development for changes to model risk, data handling, access controls, and their existing AI governance.",
       "affected_products": [],
       "affected_vendors": [],
       "cves": [],
@@ -386,40 +370,15 @@
       "related_sources": []
     },
     {
-      "id": "93602a7abf7a5d91",
-      "title": "German police investigate teen behind AI-built Prime Market drug platform",
+      "id": "789d5377403fddd6",
+      "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
       "source": "BleepingComputer",
-      "source_url": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
-      "published_at": "2026-12-22T18:50:58+00:00",
-      "collected_at": "2026-12-22T20:09:15.040640+00:00",
-      "category": "Artificial Intelligence",
-      "severity": "Low",
-      "summary": "German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents.",
-      "why_it_matters": "Security and technology teams should assess the development for changes to model risk, data handling, access controls, and their existing AI governance.",
-      "affected_products": [],
-      "affected_vendors": [],
-      "cves": [],
-      "cvss_score": null,
-      "known_exploited": false,
-      "active_exploitation": false,
-      "patch_available": false,
-      "vendor_advisory_url": null,
-      "mitre_techniques": [],
-      "tags": [],
-      "importance_score": 0,
-      "score_breakdown": [],
-      "related_sources": []
-    },
-    {
-      "id": "103d800d193f97bd",
-      "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
-      "source": "The Hacker News",
-      "source_url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
-      "published_at": "2026-12-22T17:42:41+00:00",
-      "collected_at": "2026-12-22T20:09:14.965088+00:00",
+      "source_url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
+      "published_at": "2026-12-23T17:40:49+00:00",
+      "collected_at": "2026-12-23T19:45:59.072056+00:00",
       "category": "General Cybersecurity",
       "severity": "Low",
-      "summary": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account passwords, the organization said yesterday.",
+      "summary": "Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data from DigiCert's checkout page.",
       "why_it_matters": "Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.",
       "affected_products": [],
       "affected_vendors": [],
@@ -436,65 +395,15 @@
       "related_sources": []
     },
     {
-      "id": "4ec7d1bac5d1045a",
-      "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+      "id": "b3c8df720cee7c15",
+      "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
       "source": "The Hacker News",
-      "source_url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
-      "published_at": "2026-12-22T17:31:20+00:00",
-      "collected_at": "2026-12-22T20:09:14.965287+00:00",
-      "category": "General Cybersecurity",
-      "severity": "Low",
-      "summary": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor authentication (MFA) enabled.",
-      "why_it_matters": "Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.",
-      "affected_products": [],
-      "affected_vendors": [],
-      "cves": [],
-      "cvss_score": null,
-      "known_exploited": false,
-      "active_exploitation": false,
-      "patch_available": false,
-      "vendor_advisory_url": null,
-      "mitre_techniques": [],
-      "tags": [],
-      "importance_score": 0,
-      "score_breakdown": [],
-      "related_sources": []
-    },
-    {
-      "id": "e36010b9c6506c1f",
-      "title": "Hackers Accessed Data of 26.5 Million Yazio Users",
-      "source": "SecurityWeek",
-      "source_url": "https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/",
-      "published_at": "2026-12-22T16:33:51+00:00",
-      "collected_at": "2026-12-22T20:09:15.312970+00:00",
-      "category": "General Cybersecurity",
-      "severity": "Low",
-      "summary": "Hackers breached the company’s internal systems and accessed names, email addresses, and nutrition and fitness profile information.",
-      "why_it_matters": "Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.",
-      "affected_products": [],
-      "affected_vendors": [],
-      "cves": [],
-      "cvss_score": null,
-      "known_exploited": false,
-      "active_exploitation": false,
-      "patch_available": false,
-      "vendor_advisory_url": null,
-      "mitre_techniques": [],
-      "tags": [],
-      "importance_score": 0,
-      "score_breakdown": [],
-      "related_sources": []
-    },
-    {
-      "id": "bf5cae539fd59ecf",
-      "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
-      "source": "BleepingComputer",
-      "source_url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
-      "published_at": "2026-12-22T16:32:08+00:00",
-      "collected_at": "2026-12-22T20:09:15.040812+00:00",
+      "source_url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
+      "published_at": "2026-12-23T16:50:51+00:00",
+      "collected_at": "2026-12-23T19:45:58.987133+00:00",
       "category": "Malware",
       "severity": "Low",
-      "summary": "Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions.",
+      "summary": "Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia.",
       "why_it_matters": "Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.",
       "affected_products": [],
       "affected_vendors": [],
@@ -513,15 +422,15 @@
       "related_sources": []
     },
     {
-      "id": "cff8b466aade372b",
-      "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+      "id": "4664bbacdfcd35bb",
+      "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
       "source": "The Hacker News",
-      "source_url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
-      "published_at": "2026-12-22T14:53:38+00:00",
-      "collected_at": "2026-12-22T20:09:14.965456+00:00",
-      "category": "Supply Chain",
+      "source_url": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
+      "published_at": "2026-12-23T15:43:25+00:00",
+      "collected_at": "2026-12-23T19:45:58.987351+00:00",
+      "category": "Critical Vulnerabilities",
       "severity": "Low",
-      "summary": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database.",
+      "summary": "Grafana Labs has patched a critical vulnerability in Grafana, its monitoring and dashboard software, that could crash a server and \"could be used to execute arbitrary code as the Grafana process,\" the company said in an advisory yesterday.",
       "why_it_matters": "Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.",
       "affected_products": [],
       "affected_vendors": [],
@@ -538,15 +447,93 @@
       "related_sources": []
     },
     {
-      "id": "9aadfa16ebc7b36e",
-      "title": "Game Over: Continue?",
+      "id": "793a4f6dfdb458c1",
+      "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
+      "source": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+      "published_at": "2026-12-23T15:29:06+00:00",
+      "collected_at": "2026-12-23T19:45:58.987430+00:00",
+      "category": "Malware",
+      "severity": "Low",
+      "summary": "Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise five gaming and software download websites and replace legitimate downloads with malware that grants the attacker remote access to infected computers.",
+      "why_it_matters": "Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.",
+      "affected_products": [],
+      "affected_vendors": [],
+      "cves": [],
+      "cvss_score": null,
+      "known_exploited": false,
+      "active_exploitation": false,
+      "patch_available": false,
+      "vendor_advisory_url": null,
+      "mitre_techniques": [],
+      "tags": [
+        "AI",
+        "Malware"
+      ],
+      "importance_score": 0,
+      "score_breakdown": [],
+      "related_sources": []
+    },
+    {
+      "id": "4458228db7165350",
+      "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
+      "source": "BleepingComputer",
+      "source_url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
+      "published_at": "2026-12-23T15:00:10+00:00",
+      "collected_at": "2026-12-23T19:45:59.072141+00:00",
+      "category": "Artificial Intelligence",
+      "severity": "Low",
+      "summary": "Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents to exploit vulnerabilities.",
+      "why_it_matters": "Security and technology teams should assess the development for changes to model risk, data handling, access controls, and their existing AI governance.",
+      "affected_products": [],
+      "affected_vendors": [],
+      "cves": [],
+      "cvss_score": null,
+      "known_exploited": false,
+      "active_exploitation": false,
+      "patch_available": false,
+      "vendor_advisory_url": null,
+      "mitre_techniques": [],
+      "tags": [],
+      "importance_score": 0,
+      "score_breakdown": [],
+      "related_sources": []
+    },
+    {
+      "id": "88635918003d7bd6",
+      "title": "Samuel Madden named head of the Department of Electrical Engineering and Computer Science",
+      "source": "MIT News AI",
+      "source_url": "https://news.mit.edu/2026/samuel-madden-named-eecs-department-head-1223",
+      "published_at": "2026-12-23T14:40:00+00:00",
+      "collected_at": "2026-12-23T19:46:00.524007+00:00",
+      "category": "Artificial Intelligence",
+      "severity": "Low",
+      "summary": "A leading database-systems researcher, Madden brings a record of scholarly achievement, teaching, and Institute-wide leadership to the role.",
+      "why_it_matters": "Security and technology teams should assess the development for changes to model risk, data handling, access controls, and their existing AI governance.",
+      "affected_products": [],
+      "affected_vendors": [],
+      "cves": [],
+      "cvss_score": null,
+      "known_exploited": false,
+      "active_exploitation": false,
+      "patch_available": false,
+      "vendor_advisory_url": null,
+      "mitre_techniques": [],
+      "tags": [],
+      "importance_score": 0,
+      "score_breakdown": [],
+      "related_sources": []
+    },
+    {
+      "id": "f9697bff9c44be3c",
+      "title": "AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe",
       "source": "SecurityWeek",
-      "source_url": "https://www.securityweek.com/game-over-continue/",
-      "published_at": "2026-12-22T14:30:00+00:00",
-      "collected_at": "2026-12-22T20:09:15.313134+00:00",
+      "source_url": "https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/",
+      "published_at": "2026-12-23T13:49:52+00:00",
+      "collected_at": "2026-12-23T19:45:59.320992+00:00",
       "category": "General Cybersecurity",
       "severity": "Low",
-      "summary": "Vulnerability discovery got cheap.",
+      "summary": "The attackers targeted more than 130 organizations, including component suppliers, weapons manufacturers, and policy institutions.",
       "why_it_matters": "Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.",
       "affected_products": [],
       "affected_vendors": [],
@@ -563,15 +550,15 @@
       "related_sources": []
     },
     {
-      "id": "cd7a04bbac9fcdb5",
-      "title": "OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code",
-      "source": "SecurityWeek",
-      "source_url": "https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/",
-      "published_at": "2026-12-22T13:47:29+00:00",
-      "collected_at": "2026-12-22T20:09:15.313283+00:00",
-      "category": "Cloud Security",
+      "id": "c15c7b0015660e5a",
+      "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
+      "source": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
+      "published_at": "2026-12-23T12:56:04+00:00",
+      "collected_at": "2026-12-23T19:45:58.987508+00:00",
+      "category": "Critical Vulnerabilities",
       "severity": "Low",
-      "summary": "GPT-6.2 Cyber can reverse engineer compiled software and firmware to find vulnerabilities, build exploits, and craft patches.",
+      "summary": "A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for nonexistent names and mark the answers as authenticated.",
       "why_it_matters": "Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.",
       "affected_products": [],
       "affected_vendors": [],
@@ -588,15 +575,15 @@
       "related_sources": []
     },
     {
-      "id": "3081b6130f10f2ad",
-      "title": "Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks",
-      "source": "SecurityWeek",
-      "source_url": "https://www.securityweek.com/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks/",
-      "published_at": "2026-12-22T13:33:46+00:00",
-      "collected_at": "2026-12-22T20:09:15.313441+00:00",
+      "id": "48b1fa654dd59d51",
+      "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
+      "source": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
+      "published_at": "2026-12-23T12:16:48+00:00",
+      "collected_at": "2026-12-23T19:45:58.987584+00:00",
       "category": "General Cybersecurity",
       "severity": "Low",
-      "summary": "The wave of cyberattacks most notably wrought havoc at Australia’s biggest supermarket chain, Woolworths, which suspended online shopping and grocery deliveries.",
+      "summary": "The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined.",
       "why_it_matters": "Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.",
       "affected_products": [],
       "affected_vendors": [],
@@ -613,15 +600,40 @@
       "related_sources": []
     },
     {
-      "id": "e3348881bd5d5535",
-      "title": "Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners",
-      "source": "SecurityWeek",
-      "source_url": "https://www.securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners/",
-      "published_at": "2026-12-22T12:18:55+00:00",
-      "collected_at": "2026-12-22T20:09:15.313759+00:00",
+      "id": "d8c3119d64c6f2b4",
+      "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
+      "source": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
+      "published_at": "2026-12-23T12:09:21+00:00",
+      "collected_at": "2026-12-23T19:45:58.987662+00:00",
       "category": "General Cybersecurity",
       "severity": "Low",
-      "summary": "AdvancedMD took its cloud platform offline after detecting unauthorized activity, leaving medical practices without key tools.",
+      "summary": "Credentials exposed in last week's breach of Redis's development systems have been used to gain unauthorized access, the company said yesterday.",
+      "why_it_matters": "Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.",
+      "affected_products": [],
+      "affected_vendors": [],
+      "cves": [],
+      "cvss_score": null,
+      "known_exploited": false,
+      "active_exploitation": false,
+      "patch_available": false,
+      "vendor_advisory_url": null,
+      "mitre_techniques": [],
+      "tags": [],
+      "importance_score": 0,
+      "score_breakdown": [],
+      "related_sources": []
+    },
+    {
+      "id": "752dfec4380291bd",
+      "title": "Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk",
+      "source": "SecurityWeek",
+      "source_url": "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/",
+      "published_at": "2026-12-23T11:49:58+00:00",
+      "collected_at": "2026-12-23T19:45:59.321094+00:00",
+      "category": "General Cybersecurity",
+      "severity": "Low",
+      "summary": "Hackers breached i-entry, a customer survey system operated by third-party service provider Scala Communications.",
       "why_it_matters": "Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.",
       "affected_products": [],
       "affected_vendors": [],
