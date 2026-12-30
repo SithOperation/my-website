@@ -1,38 +1,38 @@
 {
-  "generated_at": "2026-12-29T21:01:58.714541+00:00",
+  "generated_at": "2026-12-30T20:31:29.943957+00:00",
   "source_count": 8,
   "sources_succeeded": 5,
-  "articles_collected": 34,
-  "articles_after_deduplication": 32,
-  "stories_published": 20,
-  "critical_count": 1,
-  "high_count": 2,
-  "medium_count": 5,
-  "low_count": 12,
+  "articles_collected": 20,
+  "articles_after_deduplication": 19,
+  "stories_published": 19,
+  "critical_count": 2,
+  "high_count": 1,
+  "medium_count": 2,
+  "low_count": 14,
   "source_status": [
     {
       "source": "The Hacker News",
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "status": "success",
-      "articles": 15
+      "articles": 6
     },
     {
       "source": "BleepingComputer",
       "url": "https://www.bleepingcomputer.com/feed/",
       "status": "success",
-      "articles": 9
+      "articles": 7
     },
     {
       "source": "Krebs on Security",
       "url": "https://krebsonsecurity.com/feed/",
-      "status": "no_new_articles",
-      "articles": 0
+      "status": "success",
+      "articles": 1
     },
     {
       "source": "SecurityWeek",
       "url": "https://www.securityweek.com/feed/",
       "status": "success",
-      "articles": 7
+      "articles": 5
     },
     {
       "source": "CISA Cybersecurity Advisories",
@@ -49,8 +49,8 @@
     {
       "source": "Google AI",
       "url": "https://blog.google/technology/ai/rss/",
-      "status": "success",
-      "articles": 2
+      "status": "no_new_articles",
+      "articles": 0
     },
     {
       "source": "OpenAI News",
@@ -61,23 +61,27 @@
   ],
   "stories": [
     {
-      "id": "9a277e787e171c8d",
-      "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+      "id": "7a6fc91346725b66",
+      "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
       "source": "CISA Cybersecurity Advisories",
-      "source_url": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
-      "published_at": "2026-12-29T12:00:00+00:00",
-      "collected_at": "2026-12-29T21:01:57.685272+00:00",
+      "source_url": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+      "published_at": "2026-12-30T12:00:00+00:00",
+      "collected_at": "2026-12-30T20:31:28.814149+00:00",
       "category": "Active Exploitation",
       "severity": "Critical",
-      "summary": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation.",
+      "summary": "CISA has added eight new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation.",
       "why_it_matters": "Defenders should treat this as an immediate exposure-management priority, confirm whether affected systems are internet-facing, review available indicators, and apply verified vendor mitigations or updates.",
       "affected_products": [],
       "affected_vendors": [],
       "cves": [
-        "CVE-2020-15175",
-        "CVE-2026-149358",
-        "CVE-2026-161211",
-        "CVE-2026-52728"
+        "CVE-2026-107101",
+        "CVE-2026-107105",
+        "CVE-2026-13403",
+        "CVE-2026-149566",
+        "CVE-2026-160616",
+        "CVE-2026-160618",
+        "CVE-2026-160619",
+        "CVE-2026-94182"
       ],
       "cvss_score": null,
       "known_exploited": true,
@@ -114,63 +118,61 @@
       "related_sources": []
     },
     {
-      "id": "342f77946780c1c8",
-      "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+      "id": "08226f8f9e109994",
+      "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
       "source": "The Hacker News",
-      "source_url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
-      "published_at": "2026-12-29T07:50:25+00:00",
-      "collected_at": "2026-12-29T21:01:55.623293+00:00",
+      "source_url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+      "published_at": "2026-12-30T05:18:45+00:00",
+      "collected_at": "2026-12-30T20:31:26.688982+00:00",
       "category": "Active Exploitation",
-      "severity": "High",
-      "summary": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild.",
+      "severity": "Critical",
+      "summary": "The U.S.",
       "why_it_matters": "Defenders should treat this as an immediate exposure-management priority, confirm whether affected systems are internet-facing, review available indicators, and apply verified vendor mitigations or updates.",
       "affected_products": [],
       "affected_vendors": [],
       "cves": [
-        "CVE-2026-81735"
+        "CVE-2020-15175"
       ],
-      "cvss_score": 10.0,
-      "known_exploited": false,
+      "cvss_score": 7.4,
+      "known_exploited": true,
       "active_exploitation": true,
       "patch_available": false,
       "vendor_advisory_url": null,
       "mitre_techniques": [],
       "tags": [
-        "AI",
         "CVE"
       ],
-      "importance_score": 47,
+      "importance_score": 59,
       "score_breakdown": [
         {
           "signal": "Active exploitation",
           "points": 25
         },
         {
-          "signal": "Critical CVSS",
-          "points": 18
+          "signal": "CISA KEV",
+          "points": 20
+        },
+        {
+          "signal": "High CVSS",
+          "points": 10
         },
         {
           "signal": "CVE cited",
           "points": 4
         }
       ],
-      "related_sources": [
-        {
-          "source": "BleepingComputer",
-          "source_url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/"
-        }
-      ]
+      "related_sources": []
     },
     {
-      "id": "d64f7e627609de26",
-      "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws",
-      "source": "The Hacker News",
-      "source_url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
-      "published_at": "2026-12-29T12:03:05+00:00",
-      "collected_at": "2026-12-29T21:01:55.623173+00:00",
-      "category": "Active Exploitation",
+      "id": "838d661789b70f03",
+      "title": "CISA Urges Immediate Patching of Seven Exploited Vulnerabilities",
+      "source": "SecurityWeek",
+      "source_url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/",
+      "published_at": "2026-12-30T17:34:33+00:00",
+      "collected_at": "2026-12-30T20:31:26.992640+00:00",
+      "category": "Cloud Security",
       "severity": "High",
-      "summary": "The U.S.",
+      "summary": "The cybersecurity agency added GLPI, Carel boss, Nu.Validator, Movable Type, SonicWall SMA 1000, and Rocket flaws to the KEV catalog.",
       "why_it_matters": "Defenders should treat this as an immediate exposure-management priority, confirm whether affected systems are internet-facing, review available indicators, and apply verified vendor mitigations or updates.",
       "affected_products": [],
       "affected_vendors": [],
@@ -196,258 +198,40 @@
       "related_sources": []
     },
     {
-      "id": "4366badecf792280",
-      "title": "PaperCut patches seven flaws exploited in zero-day attacks",
-      "source": "BleepingComputer",
-      "source_url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
-      "published_at": "2026-12-29T20:36:45+00:00",
-      "collected_at": "2026-12-29T21:01:55.696912+00:00",
-      "category": "Active Exploitation",
+      "id": "ba716f0bd7e73a89",
+      "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+      "source": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+      "published_at": "2026-12-30T15:07:26+00:00",
+      "collected_at": "2026-12-30T20:31:26.688469+00:00",
+      "category": "Cloud Security",
       "severity": "Medium",
-      "summary": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers.",
-      "why_it_matters": "Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.",
+      "summary": "UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass authentication.",
+      "why_it_matters": "Organizations should inventory potentially affected products, review the original advisory and prioritize the available security update, and monitor for credible exploitation evidence.",
       "affected_products": [],
       "affected_vendors": [],
-      "cves": [],
-      "cvss_score": null,
+      "cves": [
+        "CVE-2026-162355"
+      ],
+      "cvss_score": 9.6,
       "known_exploited": false,
       "active_exploitation": false,
       "patch_available": true,
       "vendor_advisory_url": null,
       "mitre_techniques": [],
       "tags": [
-        "Zero-Day"
+        "CVE"
       ],
-      "importance_score": 22,
+      "importance_score": 26,
       "score_breakdown": [
         {
-          "signal": "Zero-day",
+          "signal": "Critical CVSS",
           "points": 18
         },
         {
           "signal": "Patch available",
           "points": 4
-        }
-      ],
-      "related_sources": []
-    },
-    {
-      "id": "06bb7bd258ce1dc3",
-      "title": "Red Hat Investigating Ansible Galaxy Hack",
-      "source": "SecurityWeek",
-      "source_url": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/",
-      "published_at": "2026-12-29T13:00:19+00:00",
-      "collected_at": "2026-12-29T21:01:55.987852+00:00",
-      "category": "Active Exploitation",
-      "severity": "Medium",
-      "summary": "A zero-day flaw let an attacker run code during collection imports and expose API tokens, GitHub tokens, and admin credentials in public logs.",
-      "why_it_matters": "Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.",
-      "affected_products": [],
-      "affected_vendors": [],
-      "cves": [],
-      "cvss_score": null,
-      "known_exploited": false,
-      "active_exploitation": false,
-      "patch_available": false,
-      "vendor_advisory_url": null,
-      "mitre_techniques": [],
-      "tags": [
-        "Zero-Day"
-      ],
-      "importance_score": 18,
-      "score_breakdown": [
-        {
-          "signal": "Zero-day",
-          "points": 18
-        }
-      ],
-      "related_sources": []
-    },
-    {
-      "id": "0bc774829ddb7a66",
-      "title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
-      "source": "SecurityWeek",
-      "source_url": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
-      "published_at": "2026-12-29T10:25:43+00:00",
-      "collected_at": "2026-12-29T21:01:55.988124+00:00",
-      "category": "Active Exploitation",
-      "severity": "Medium",
-      "summary": "Halo has patched all hosted instances, but threat actors are targeting self-hosted deployments.",
-      "why_it_matters": "Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.",
-      "affected_products": [],
-      "affected_vendors": [],
-      "cves": [],
-      "cvss_score": null,
-      "known_exploited": false,
-      "active_exploitation": false,
-      "patch_available": false,
-      "vendor_advisory_url": null,
-      "mitre_techniques": [],
-      "tags": [
-        "Zero-Day"
-      ],
-      "importance_score": 18,
-      "score_breakdown": [
-        {
-          "signal": "Zero-day",
-          "points": 18
-        }
-      ],
-      "related_sources": []
-    },
-    {
-      "id": "5157e059c190eb51",
-      "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
-      "source": "SecurityWeek",
-      "source_url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
-      "published_at": "2026-12-29T08:42:00+00:00",
-      "collected_at": "2026-12-29T21:01:55.988241+00:00",
-      "category": "Active Exploitation",
-      "severity": "Medium",
-      "summary": "PaperCut has fixed 7 flaws, warning that attackers have been chaining up to 4 to achieve remote code execution.",
-      "why_it_matters": "Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.",
-      "affected_products": [],
-      "affected_vendors": [],
-      "cves": [],
-      "cvss_score": null,
-      "known_exploited": false,
-      "active_exploitation": false,
-      "patch_available": false,
-      "vendor_advisory_url": null,
-      "mitre_techniques": [],
-      "tags": [
-        "Zero-Day"
-      ],
-      "importance_score": 18,
-      "score_breakdown": [
-        {
-          "signal": "Zero-day",
-          "points": 18
-        }
-      ],
-      "related_sources": []
-    },
-    {
-      "id": "456897b9712a47f6",
-      "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
-      "source": "The Hacker News",
-      "source_url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
-      "published_at": "2026-12-29T04:18:04+00:00",
-      "collected_at": "2026-12-29T21:01:55.623505+00:00",
-      "category": "Active Exploitation",
-      "severity": "Medium",
-      "summary": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform.",
-      "why_it_matters": "Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.",
-      "affected_products": [],
-      "affected_vendors": [],
-      "cves": [],
-      "cvss_score": null,
-      "known_exploited": false,
-      "active_exploitation": false,
-      "patch_available": false,
-      "vendor_advisory_url": null,
-      "mitre_techniques": [],
-      "tags": [
-        "Zero-Day"
-      ],
-      "importance_score": 18,
-      "score_breakdown": [
-        {
-          "signal": "Zero-day",
-          "points": 18
-        }
-      ],
-      "related_sources": []
-    },
-    {
-      "id": "fd70d8dd5ec483fe",
-      "title": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack",
-      "source": "SecurityWeek",
-      "source_url": "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/",
-      "published_at": "2026-12-29T08:22:46+00:00",
-      "collected_at": "2026-12-29T21:01:55.988351+00:00",
-      "category": "Ransomware",
-      "severity": "Low",
-      "summary": "The German company has taken IT systems offline after hackers stole data in what appears to be preparation for a ransomware attack.",
-      "why_it_matters": "Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.",
-      "affected_products": [],
-      "affected_vendors": [],
-      "cves": [],
-      "cvss_score": null,
-      "known_exploited": false,
-      "active_exploitation": false,
-      "patch_available": false,
-      "vendor_advisory_url": null,
-      "mitre_techniques": [],
-      "tags": [
-        "Ransomware"
-      ],
-      "importance_score": 12,
-      "score_breakdown": [
-        {
-          "signal": "Ransomware",
-          "points": 12
-        }
-      ],
-      "related_sources": []
-    },
-    {
-      "id": "f1b4936fcbbad5c8",
-      "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
-      "source": "BleepingComputer",
-      "source_url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
-      "published_at": "2026-12-29T09:16:32+00:00",
-      "collected_at": "2026-12-29T21:01:55.697803+00:00",
-      "category": "Government Advisories",
-      "severity": "Low",
-      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in attacks and ordered federal agencies to secure their systems by Thursday.",
-      "why_it_matters": "Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.",
-      "affected_products": [],
-      "affected_vendors": [],
-      "cves": [],
-      "cvss_score": null,
-      "known_exploited": false,
-      "active_exploitation": false,
-      "patch_available": false,
-      "vendor_advisory_url": null,
-      "mitre_techniques": [],
-      "tags": [],
-      "importance_score": 8,
-      "score_breakdown": [
-        {
-          "signal": "Government advisory",
-          "points": 8
-        }
-      ],
-      "related_sources": []
-    },
-    {
-      "id": "de7af41a0586752a",
-      "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
-      "source": "The Hacker News",
-      "source_url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
-      "published_at": "2026-12-29T12:46:39+00:00",
-      "collected_at": "2026-12-29T21:01:55.622754+00:00",
-      "category": "Critical Vulnerabilities",
-      "severity": "Low",
-      "summary": "A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs, a security research firm, demonstrated yesterday.",
-      "why_it_matters": "Organizations should inventory potentially affected products, review the original advisory, and monitor for credible exploitation evidence.",
-      "affected_products": [],
-      "affected_vendors": [],
-      "cves": [
-        "CVE-2026-157642"
-      ],
-      "cvss_score": null,
-      "known_exploited": false,
-      "active_exploitation": false,
-      "patch_available": false,
-      "vendor_advisory_url": null,
-      "mitre_techniques": [],
-      "tags": [
-        "CVE"
-      ],
-      "importance_score": 4,
-      "score_breakdown": [
+        },
         {
           "signal": "CVE cited",
           "points": 4
@@ -456,76 +240,54 @@
       "related_sources": []
     },
     {
-      "id": "9b064897a592f374",
-      "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
+      "id": "730228ec4da37a71",
+      "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
       "source": "The Hacker News",
-      "source_url": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
-      "published_at": "2026-12-29T12:31:15+00:00",
-      "collected_at": "2026-12-29T21:01:55.622888+00:00",
+      "source_url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+      "published_at": "2026-12-30T15:18:58+00:00",
+      "collected_at": "2026-12-30T20:31:26.688204+00:00",
       "category": "Critical Vulnerabilities",
-      "severity": "Low",
-      "summary": "Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution.",
-      "why_it_matters": "Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.",
+      "severity": "Medium",
+      "summary": "A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar.",
+      "why_it_matters": "Organizations should inventory potentially affected products, review the original advisory, and monitor for credible exploitation evidence.",
       "affected_products": [],
       "affected_vendors": [],
-      "cves": [],
-      "cvss_score": null,
+      "cves": [
+        "CVE-2026-19490"
+      ],
+      "cvss_score": 9.3,
       "known_exploited": false,
       "active_exploitation": false,
-      "patch_available": true,
+      "patch_available": false,
       "vendor_advisory_url": null,
       "mitre_techniques": [],
-      "tags": [],
-      "importance_score": 4,
+      "tags": [
+        "CVE"
+      ],
+      "importance_score": 22,
       "score_breakdown": [
         {
-          "signal": "Patch available",
+          "signal": "Critical CVSS",
+          "points": 18
+        },
+        {
+          "signal": "CVE cited",
           "points": 4
         }
       ],
       "related_sources": []
     },
     {
-      "id": "2eedbe0bb410e440",
-      "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
-      "source": "The Hacker News",
-      "source_url": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
-      "published_at": "2026-12-29T03:36:54+00:00",
-      "collected_at": "2026-12-29T21:01:55.624008+00:00",
-      "category": "Cloud Security",
-      "severity": "Low",
-      "summary": "PaperCut has released security updates for its NG and MF print management software after attackers chained up to four vulnerabilities to run code remotely on internet-facing servers, the company said.",
-      "why_it_matters": "Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.",
-      "affected_products": [],
-      "affected_vendors": [],
-      "cves": [],
-      "cvss_score": null,
-      "known_exploited": false,
-      "active_exploitation": false,
-      "patch_available": true,
-      "vendor_advisory_url": null,
-      "mitre_techniques": [],
-      "tags": [],
-      "importance_score": 4,
-      "score_breakdown": [
-        {
-          "signal": "Patch available",
-          "points": 4
-        }
-      ],
-      "related_sources": []
-    },
-    {
-      "id": "d0e5f2f469aa8f31",
-      "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
+      "id": "b4bca5197e060d67",
+      "title": "Oscar Health Data Breaches Impact 8.1 Million People",
       "source": "SecurityWeek",
-      "source_url": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
-      "published_at": "2026-12-29T17:58:28+00:00",
-      "collected_at": "2026-12-29T21:01:55.987563+00:00",
-      "category": "Cloud Security",
+      "source_url": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/",
+      "published_at": "2026-12-30T09:06:43+00:00",
+      "collected_at": "2026-12-30T20:31:26.992811+00:00",
+      "category": "Data Breaches",
       "severity": "Low",
-      "summary": "A hacker broke into a Google cloud testing environment and took code from two widely available Gemini 4 models.",
-      "why_it_matters": "Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.",
+      "summary": "Contact information, Social Security numbers, and health insurance details were stolen in three separate incidents.",
+      "why_it_matters": "Potentially affected organizations and individuals should follow confirmed notifications, review exposed-data risk, and strengthen monitoring for follow-on fraud or credential abuse.",
       "affected_products": [],
       "affected_vendors": [],
       "cves": [],
@@ -535,21 +297,90 @@
       "patch_available": false,
       "vendor_advisory_url": null,
       "mitre_techniques": [],
-      "tags": [],
-      "importance_score": 0,
-      "score_breakdown": [],
+      "tags": [
+        "Data Breach"
+      ],
+      "importance_score": 10,
+      "score_breakdown": [
+        {
+          "signal": "Major data exposure",
+          "points": 10
+        }
+      ],
       "related_sources": []
     },
     {
-      "id": "20719502430677a8",
-      "title": "Wyoming declares state of emergency after flood of cyberattacks",
+      "id": "99914970dea20879",
+      "title": "ezTaxReturn Data Breach Impacts 2.6 Million People",
+      "source": "SecurityWeek",
+      "source_url": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/",
+      "published_at": "2026-12-30T07:23:20+00:00",
+      "collected_at": "2026-12-30T20:31:26.993274+00:00",
+      "category": "Data Breaches",
+      "severity": "Low",
+      "summary": "ezTaxReturn provides online services for preparing and filing federal and state tax returns.",
+      "why_it_matters": "Potentially affected organizations and individuals should follow confirmed notifications, review exposed-data risk, and strengthen monitoring for follow-on fraud or credential abuse.",
+      "affected_products": [],
+      "affected_vendors": [],
+      "cves": [],
+      "cvss_score": null,
+      "known_exploited": false,
+      "active_exploitation": false,
+      "patch_available": false,
+      "vendor_advisory_url": null,
+      "mitre_techniques": [],
+      "tags": [
+        "Data Breach"
+      ],
+      "importance_score": 10,
+      "score_breakdown": [
+        {
+          "signal": "Major data exposure",
+          "points": 10
+        }
+      ],
+      "related_sources": []
+    },
+    {
+      "id": "0157789e617f56b5",
+      "title": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks",
+      "source": "SecurityWeek",
+      "source_url": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/",
+      "published_at": "2026-12-30T08:22:42+00:00",
+      "collected_at": "2026-12-30T20:31:26.993110+00:00",
+      "category": "Critical Vulnerabilities",
+      "severity": "Low",
+      "summary": "The max-severity flaw was fixed in UI-TARS source code, but the patch was never pushed to NPM.",
+      "why_it_matters": "Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.",
+      "affected_products": [],
+      "affected_vendors": [],
+      "cves": [],
+      "cvss_score": null,
+      "known_exploited": false,
+      "active_exploitation": false,
+      "patch_available": true,
+      "vendor_advisory_url": null,
+      "mitre_techniques": [],
+      "tags": [],
+      "importance_score": 4,
+      "score_breakdown": [
+        {
+          "signal": "Patch available",
+          "points": 4
+        }
+      ],
+      "related_sources": []
+    },
+    {
+      "id": "629a24309f39db1d",
+      "title": "Princess Cruises phishing emails use real customer booking data",
       "source": "BleepingComputer",
-      "source_url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
-      "published_at": "2026-12-29T16:32:43+00:00",
-      "collected_at": "2026-12-29T21:01:55.697238+00:00",
+      "source_url": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
+      "published_at": "2026-12-30T16:31:42+00:00",
+      "collected_at": "2026-12-30T20:31:26.776578+00:00",
       "category": "General Cybersecurity",
       "severity": "Low",
-      "summary": "The State of Wyoming declared a state of emergency on Monday following multiple cyberattacks, the most recent of which affected government systems this month.",
+      "summary": "Princess Cruises customers are being targeted in a phishing campaign that uses legitimate reservation information and company emails to trick recipients into sharing their credit card information.",
       "why_it_matters": "Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.",
       "affected_products": [],
       "affected_vendors": [],
@@ -566,16 +397,16 @@
       "related_sources": []
     },
     {
-      "id": "c31ad91e91a56981",
-      "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
-      "source": "The Hacker News",
-      "source_url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
-      "published_at": "2026-12-29T16:11:48+00:00",
-      "collected_at": "2026-12-29T21:01:55.622273+00:00",
-      "category": "Artificial Intelligence",
+      "id": "57c79ee1ef3be58a",
+      "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+      "source": "BleepingComputer",
+      "source_url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
+      "published_at": "2026-12-30T15:26:18+00:00",
+      "collected_at": "2026-12-30T20:31:26.776761+00:00",
+      "category": "Malware",
       "severity": "Low",
-      "summary": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code.",
-      "why_it_matters": "Security and technology teams should assess the development for changes to model risk, data handling, access controls, and their existing AI governance.",
+      "summary": "An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about 80 minutes.",
+      "why_it_matters": "Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.",
       "affected_products": [],
       "affected_vendors": [],
       "cves": [],
@@ -586,54 +417,22 @@
       "vendor_advisory_url": null,
       "mitre_techniques": [],
       "tags": [
-        "AI"
-      ],
-      "importance_score": 0,
-      "score_breakdown": [],
-      "related_sources": [
-        {
-          "source": "BleepingComputer",
-          "source_url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
-        }
-      ]
-    },
-    {
-      "id": "de87d45eda48046e",
-      "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
-      "source": "The Hacker News",
-      "source_url": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
-      "published_at": "2026-12-29T16:11:45+00:00",
-      "collected_at": "2026-12-29T21:01:55.622466+00:00",
-      "category": "Artificial Intelligence",
-      "severity": "Low",
-      "summary": "Anthropic on Tuesday said it has removed an \"intrusive module\" that was quietly slipped into the Claude Desktop app, and that it plans to remove similar code from its Android and iOS apps.",
-      "why_it_matters": "Security and technology teams should assess the development for changes to model risk, data handling, access controls, and their existing AI governance.",
-      "affected_products": [],
-      "affected_vendors": [],
-      "cves": [],
-      "cvss_score": null,
-      "known_exploited": false,
-      "active_exploitation": false,
-      "patch_available": false,
-      "vendor_advisory_url": null,
-      "mitre_techniques": [],
-      "tags": [
-        "AI"
+        "Malware"
       ],
       "importance_score": 0,
       "score_breakdown": [],
       "related_sources": []
     },
     {
-      "id": "809908d1d23c763b",
-      "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
-      "source": "The Hacker News",
-      "source_url": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
-      "published_at": "2026-12-29T16:07:53+00:00",
-      "collected_at": "2026-12-29T21:01:55.622618+00:00",
-      "category": "Critical Vulnerabilities",
+      "id": "051b920a557d2ddd",
+      "title": "Apache Software Foundation discloses breach, resets credentials",
+      "source": "BleepingComputer",
+      "source_url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+      "published_at": "2026-12-30T13:58:29+00:00",
+      "collected_at": "2026-12-30T20:31:26.776925+00:00",
+      "category": "General Cybersecurity",
       "severity": "Low",
-      "summary": "Customers of the German hosting provider netcup must switch their virtual servers off and back on to apply a fix for a high-severity flaw in QEMU, the virtualization software running underneath them.",
+      "summary": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident.",
       "why_it_matters": "Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.",
       "affected_products": [],
       "affected_vendors": [],
@@ -650,16 +449,16 @@
       "related_sources": []
     },
     {
-      "id": "2270658696fa7f50",
-      "title": "60 of our biggest announcements in 2026",
-      "source": "Google AI",
-      "source_url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
-      "published_at": "2026-12-29T15:00:00+00:00",
-      "collected_at": "2026-12-29T21:01:58.127562+00:00",
-      "category": "Artificial Intelligence",
+      "id": "3adb4cae8fc3e563",
+      "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
+      "source": "BleepingComputer",
+      "source_url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+      "published_at": "2026-12-30T12:51:52+00:00",
+      "collected_at": "2026-12-30T20:31:26.777247+00:00",
+      "category": "General Cybersecurity",
       "severity": "Low",
-      "summary": "Large cream 2026 over a dark grid of animated 3D colored blocks displaying Google product, hardware, and AI launch visuals",
-      "why_it_matters": "Security and technology teams should assess the development for changes to model risk, data handling, access controls, and their existing AI governance.",
+      "summary": "A 26-year-old local privilege escalation flaw in the GNU C Library (glibc) allows unprivileged local attackers to gain root on default installations of major Linux distributions.",
+      "why_it_matters": "Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.",
       "affected_products": [],
       "affected_vendors": [],
       "cves": [],
@@ -675,16 +474,171 @@
       "related_sources": []
     },
     {
-      "id": "3a38614c1e110685",
-      "title": "The latest AI news we announced in December 2026",
-      "source": "Google AI",
-      "source_url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
-      "published_at": "2026-12-29T15:00:00+00:00",
-      "collected_at": "2026-12-29T21:01:58.127706+00:00",
-      "category": "Artificial Intelligence",
+      "id": "ffd98c4b9480cf0b",
+      "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+      "source": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+      "published_at": "2026-12-30T11:42:48+00:00",
+      "collected_at": "2026-12-30T20:31:26.688648+00:00",
+      "category": "Malware",
       "severity": "Low",
-      "summary": "Curved arc highlighting Frontier & creative models above cards for Gemini Titanium, Nano Banana 3, and Lyria 4 on light blue.",
-      "why_it_matters": "Security and technology teams should assess the development for changes to model risk, data handling, access controls, and their existing AI governance.",
+      "summary": "Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of data from compromised Macs.",
+      "why_it_matters": "Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.",
+      "affected_products": [],
+      "affected_vendors": [],
+      "cves": [],
+      "cvss_score": null,
+      "known_exploited": false,
+      "active_exploitation": false,
+      "patch_available": false,
+      "vendor_advisory_url": null,
+      "mitre_techniques": [],
+      "tags": [
+        "AI",
+        "Malware"
+      ],
+      "importance_score": 0,
+      "score_breakdown": [],
+      "related_sources": []
+    },
+    {
+      "id": "e302be09ecac19b0",
+      "title": "Coinbase says Christmas Day hack didn't affect customer funds",
+      "source": "BleepingComputer",
+      "source_url": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
+      "published_at": "2026-12-30T09:16:32+00:00",
+      "collected_at": "2026-12-30T20:31:26.777403+00:00",
+      "category": "General Cybersecurity",
+      "severity": "Low",
+      "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers behind a crypto theft incident on Christmas Day didn't steal any customer funds.",
+      "why_it_matters": "Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.",
+      "affected_products": [],
+      "affected_vendors": [],
+      "cves": [],
+      "cvss_score": null,
+      "known_exploited": false,
+      "active_exploitation": false,
+      "patch_available": false,
+      "vendor_advisory_url": null,
+      "mitre_techniques": [],
+      "tags": [],
+      "importance_score": 0,
+      "score_breakdown": [],
+      "related_sources": []
+    },
+    {
+      "id": "8c01992428f7bab2",
+      "title": "Wyoming Becomes Fourth State to Declare Cyber Emergency in December",
+      "source": "SecurityWeek",
+      "source_url": "https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/",
+      "published_at": "2026-12-30T09:03:21+00:00",
+      "collected_at": "2026-12-30T20:31:26.992963+00:00",
+      "category": "General Cybersecurity",
+      "severity": "Low",
+      "summary": "Four December cyberattacks, two of them believed to be AI-assisted, disrupted state services and exposed personal information.",
+      "why_it_matters": "Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.",
+      "affected_products": [],
+      "affected_vendors": [],
+      "cves": [],
+      "cvss_score": null,
+      "known_exploited": false,
+      "active_exploitation": false,
+      "patch_available": false,
+      "vendor_advisory_url": null,
+      "mitre_techniques": [],
+      "tags": [],
+      "importance_score": 0,
+      "score_breakdown": [],
+      "related_sources": []
+    },
+    {
+      "id": "587a6d821979789c",
+      "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
+      "source": "BleepingComputer",
+      "source_url": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
+      "published_at": "2026-12-30T08:14:11+00:00",
+      "collected_at": "2026-12-30T20:31:26.777554+00:00",
+      "category": "General Cybersecurity",
+      "severity": "Low",
+      "summary": "A 12-year-old Linux kernel security flaw (dubbed BunkerBuster) can let remote attackers bypass host-based IPv6 firewall rules and reach internal or restricted network services like SSH, even when the firewall explicitly blocks external access.",
+      "why_it_matters": "Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.",
+      "affected_products": [],
+      "affected_vendors": [],
+      "cves": [],
+      "cvss_score": null,
+      "known_exploited": false,
+      "active_exploitation": false,
+      "patch_available": false,
+      "vendor_advisory_url": null,
+      "mitre_techniques": [],
+      "tags": [],
+      "importance_score": 0,
+      "score_breakdown": [],
+      "related_sources": []
+    },
+    {
+      "id": "66b76588d56088e3",
+      "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+      "source": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+      "published_at": "2026-12-30T07:57:59+00:00",
+      "collected_at": "2026-12-30T20:31:26.688816+00:00",
+      "category": "Malware",
+      "severity": "Low",
+      "summary": "An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that has infected thousands of iPhones across more than 90 countries and territories in late December 2026.",
+      "why_it_matters": "Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.",
+      "affected_products": [],
+      "affected_vendors": [],
+      "cves": [],
+      "cvss_score": null,
+      "known_exploited": false,
+      "active_exploitation": false,
+      "patch_available": false,
+      "vendor_advisory_url": null,
+      "mitre_techniques": [],
+      "tags": [
+        "Malware"
+      ],
+      "importance_score": 0,
+      "score_breakdown": [],
+      "related_sources": []
+    },
+    {
+      "id": "fcefd9a3dd7ae26d",
+      "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+      "source": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+      "published_at": "2026-12-30T02:38:42+00:00",
+      "collected_at": "2026-12-30T20:31:26.689142+00:00",
+      "category": "General Cybersecurity",
+      "severity": "Low",
+      "summary": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week.",
+      "why_it_matters": "Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.",
+      "affected_products": [],
+      "affected_vendors": [],
+      "cves": [],
+      "cvss_score": null,
+      "known_exploited": false,
+      "active_exploitation": false,
+      "patch_available": false,
+      "vendor_advisory_url": null,
+      "mitre_techniques": [],
+      "tags": [],
+      "importance_score": 0,
+      "score_breakdown": [],
+      "related_sources": []
+    },
+    {
+      "id": "f58461bea72bd68c",
+      "title": "Happy 17th Birthday to KrebsOnSecurity.com",
+      "source": "Krebs on Security",
+      "source_url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+      "published_at": "2026-12-29T23:17:21+00:00",
+      "collected_at": "2026-12-30T20:31:26.912602+00:00",
+      "category": "General Cybersecurity",
+      "severity": "Low",
+      "summary": "KrebsOnSecurity celebrates its 17th anniversary today! Congratulations on making it through a rather tumultuous year that ceaselessly tested us on nearly everything we've learned about security.",
+      "why_it_matters": "Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.",
       "affected_products": [],
       "affected_vendors": [],
       "cves": [],
