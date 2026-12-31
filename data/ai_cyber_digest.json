@@ -1,38 +1,38 @@
 {
-  "generated_at": "2026-12-30T20:31:29.943957+00:00",
+  "generated_at": "2026-12-31T20:45:55.469201+00:00",
   "source_count": 8,
   "sources_succeeded": 5,
-  "articles_collected": 20,
+  "articles_collected": 19,
   "articles_after_deduplication": 19,
   "stories_published": 19,
   "critical_count": 2,
-  "high_count": 1,
+  "high_count": 0,
   "medium_count": 2,
-  "low_count": 14,
+  "low_count": 15,
   "source_status": [
     {
       "source": "The Hacker News",
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "status": "success",
-      "articles": 6
+      "articles": 8
     },
     {
       "source": "BleepingComputer",
       "url": "https://www.bleepingcomputer.com/feed/",
       "status": "success",
-      "articles": 7
+      "articles": 5
     },
     {
       "source": "Krebs on Security",
       "url": "https://krebsonsecurity.com/feed/",
-      "status": "success",
-      "articles": 1
+      "status": "no_new_articles",
+      "articles": 0
     },
     {
       "source": "SecurityWeek",
       "url": "https://www.securityweek.com/feed/",
       "status": "success",
-      "articles": 5
+      "articles": 4
     },
     {
       "source": "CISA Cybersecurity Advisories",
@@ -43,8 +43,8 @@
     {
       "source": "MIT News AI",
       "url": "https://news.mit.edu/rss/topic/artificial-intelligence2",
-      "status": "no_new_articles",
-      "articles": 0
+      "status": "success",
+      "articles": 1
     },
     {
       "source": "Google AI",
@@ -61,27 +61,66 @@
   ],
   "stories": [
     {
-      "id": "7a6fc91346725b66",
-      "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
-      "source": "CISA Cybersecurity Advisories",
-      "source_url": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
-      "published_at": "2026-12-30T12:00:00+00:00",
-      "collected_at": "2026-12-30T20:31:28.814149+00:00",
+      "id": "31ef4a9a04c132ab",
+      "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+      "source": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+      "published_at": "2026-12-31T08:48:35+00:00",
+      "collected_at": "2026-12-31T20:45:52.363110+00:00",
       "category": "Active Exploitation",
       "severity": "Critical",
-      "summary": "CISA has added eight new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation.",
+      "summary": "The U.S.",
       "why_it_matters": "Defenders should treat this as an immediate exposure-management priority, confirm whether affected systems are internet-facing, review available indicators, and apply verified vendor mitigations or updates.",
       "affected_products": [],
       "affected_vendors": [],
       "cves": [
-        "CVE-2026-107101",
-        "CVE-2026-107105",
-        "CVE-2026-13403",
-        "CVE-2026-149566",
-        "CVE-2026-160616",
-        "CVE-2026-160618",
-        "CVE-2026-160619",
-        "CVE-2026-94182"
+        "CVE-2026-107101"
+      ],
+      "cvss_score": 9.2,
+      "known_exploited": true,
+      "active_exploitation": true,
+      "patch_available": false,
+      "vendor_advisory_url": null,
+      "mitre_techniques": [],
+      "tags": [
+        "CVE"
+      ],
+      "importance_score": 67,
+      "score_breakdown": [
+        {
+          "signal": "Active exploitation",
+          "points": 25
+        },
+        {
+          "signal": "CISA KEV",
+          "points": 20
+        },
+        {
+          "signal": "Critical CVSS",
+          "points": 18
+        },
+        {
+          "signal": "CVE cited",
+          "points": 4
+        }
+      ],
+      "related_sources": []
+    },
+    {
+      "id": "c0218c2005577d25",
+      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+      "source": "CISA Cybersecurity Advisories",
+      "source_url": "https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog",
+      "published_at": "2026-12-31T12:00:00+00:00",
+      "collected_at": "2026-12-31T20:45:54.392835+00:00",
+      "category": "Active Exploitation",
+      "severity": "Critical",
+      "summary": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation.",
+      "why_it_matters": "Defenders should treat this as an immediate exposure-management priority, confirm whether affected systems are internet-facing, review available indicators, and apply verified vendor mitigations or updates.",
+      "affected_products": [],
+      "affected_vendors": [],
+      "cves": [
+        "CVE-2026-160777"
       ],
       "cvss_score": null,
       "known_exploited": true,
@@ -118,144 +157,181 @@
       "related_sources": []
     },
     {
-      "id": "08226f8f9e109994",
-      "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+      "id": "dfc2bca2489a669a",
+      "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
       "source": "The Hacker News",
-      "source_url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
-      "published_at": "2026-12-30T05:18:45+00:00",
-      "collected_at": "2026-12-30T20:31:26.688982+00:00",
+      "source_url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+      "published_at": "2026-12-31T15:17:26+00:00",
+      "collected_at": "2026-12-31T20:45:52.362542+00:00",
       "category": "Active Exploitation",
-      "severity": "Critical",
-      "summary": "The U.S.",
-      "why_it_matters": "Defenders should treat this as an immediate exposure-management priority, confirm whether affected systems are internet-facing, review available indicators, and apply verified vendor mitigations or updates.",
-      "affected_products": [],
-      "affected_vendors": [],
-      "cves": [
-        "CVE-2020-15175"
-      ],
-      "cvss_score": 7.4,
-      "known_exploited": true,
-      "active_exploitation": true,
-      "patch_available": false,
-      "vendor_advisory_url": null,
-      "mitre_techniques": [],
-      "tags": [
-        "CVE"
-      ],
-      "importance_score": 59,
-      "score_breakdown": [
-        {
-          "signal": "Active exploitation",
-          "points": 25
-        },
-        {
-          "signal": "CISA KEV",
-          "points": 20
-        },
-        {
-          "signal": "High CVSS",
-          "points": 10
-        },
-        {
-          "signal": "CVE cited",
-          "points": 4
-        }
-      ],
-      "related_sources": []
-    },
-    {
-      "id": "838d661789b70f03",
-      "title": "CISA Urges Immediate Patching of Seven Exploited Vulnerabilities",
-      "source": "SecurityWeek",
-      "source_url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/",
-      "published_at": "2026-12-30T17:34:33+00:00",
-      "collected_at": "2026-12-30T20:31:26.992640+00:00",
-      "category": "Cloud Security",
-      "severity": "High",
-      "summary": "The cybersecurity agency added GLPI, Carel boss, Nu.Validator, Movable Type, SonicWall SMA 1000, and Rocket flaws to the KEV catalog.",
-      "why_it_matters": "Defenders should treat this as an immediate exposure-management priority, confirm whether affected systems are internet-facing, review available indicators, and apply verified vendor mitigations or updates.",
+      "severity": "Medium",
+      "summary": "ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform.",
+      "why_it_matters": "Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.",
       "affected_products": [],
       "affected_vendors": [],
       "cves": [],
       "cvss_score": null,
-      "known_exploited": true,
-      "active_exploitation": true,
+      "known_exploited": false,
+      "active_exploitation": false,
+      "patch_available": false,
+      "vendor_advisory_url": null,
+      "mitre_techniques": [],
+      "tags": [
+        "Zero-Day"
+      ],
+      "importance_score": 18,
+      "score_breakdown": [
+        {
+          "signal": "Zero-day",
+          "points": 18
+        }
+      ],
+      "related_sources": []
+    },
+    {
+      "id": "12a7d26965b5594f",
+      "title": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor",
+      "source": "SecurityWeek",
+      "source_url": "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/",
+      "published_at": "2026-12-31T10:47:21+00:00",
+      "collected_at": "2026-12-31T20:45:52.672945+00:00",
+      "category": "Active Exploitation",
+      "severity": "Medium",
+      "summary": "Other noteworthy stories that might have slipped under the radar: Pentagon unveils new cyber strategy, ZeroTier hacked via suspected zero-day, Google adds cryptanalysis safeguards.",
+      "why_it_matters": "Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.",
+      "affected_products": [],
+      "affected_vendors": [],
+      "cves": [],
+      "cvss_score": null,
+      "known_exploited": false,
+      "active_exploitation": false,
+      "patch_available": false,
+      "vendor_advisory_url": null,
+      "mitre_techniques": [],
+      "tags": [
+        "Malware",
+        "Zero-Day"
+      ],
+      "importance_score": 18,
+      "score_breakdown": [
+        {
+          "signal": "Zero-day",
+          "points": 18
+        }
+      ],
+      "related_sources": []
+    },
+    {
+      "id": "58bff2b7022783af",
+      "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+      "source": "BleepingComputer",
+      "source_url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+      "published_at": "2026-12-31T15:49:47+00:00",
+      "collected_at": "2026-12-31T20:45:52.462939+00:00",
+      "category": "Ransomware",
+      "severity": "Low",
+      "summary": "Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data.",
+      "why_it_matters": "Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.",
+      "affected_products": [],
+      "affected_vendors": [],
+      "cves": [],
+      "cvss_score": null,
+      "known_exploited": false,
+      "active_exploitation": false,
+      "patch_available": false,
+      "vendor_advisory_url": null,
+      "mitre_techniques": [],
+      "tags": [
+        "Data Breach"
+      ],
+      "importance_score": 12,
+      "score_breakdown": [
+        {
+          "signal": "Ransomware",
+          "points": 12
+        }
+      ],
+      "related_sources": []
+    },
+    {
+      "id": "016367f8df8f297f",
+      "title": "Zoho confirms data breach after hackers compromise employee accounts",
+      "source": "BleepingComputer",
+      "source_url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+      "published_at": "2026-12-31T14:45:30+00:00",
+      "collected_at": "2026-12-31T20:45:52.463095+00:00",
+      "category": "Data Breaches",
+      "severity": "Low",
+      "summary": "Zoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack.",
+      "why_it_matters": "Potentially affected organizations and individuals should follow confirmed notifications, review exposed-data risk, and strengthen monitoring for follow-on fraud or credential abuse.",
+      "affected_products": [],
+      "affected_vendors": [],
+      "cves": [],
+      "cvss_score": null,
+      "known_exploited": false,
+      "active_exploitation": false,
+      "patch_available": false,
+      "vendor_advisory_url": null,
+      "mitre_techniques": [],
+      "tags": [
+        "Data Breach"
+      ],
+      "importance_score": 10,
+      "score_breakdown": [
+        {
+          "signal": "Major data exposure",
+          "points": 10
+        }
+      ],
+      "related_sources": []
+    },
+    {
+      "id": "153918d6176a89fe",
+      "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+      "source": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+      "published_at": "2026-12-31T02:17:50+00:00",
+      "collected_at": "2026-12-31T20:45:52.363431+00:00",
+      "category": "Government Advisories",
+      "severity": "Low",
+      "summary": "The U.S.",
+      "why_it_matters": "Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.",
+      "affected_products": [],
+      "affected_vendors": [],
+      "cves": [],
+      "cvss_score": null,
+      "known_exploited": false,
+      "active_exploitation": false,
       "patch_available": false,
       "vendor_advisory_url": null,
       "mitre_techniques": [],
       "tags": [],
-      "importance_score": 45,
+      "importance_score": 8,
       "score_breakdown": [
         {
-          "signal": "Active exploitation",
-          "points": 25
-        },
-        {
-          "signal": "CISA KEV",
-          "points": 20
+          "signal": "Government advisory",
+          "points": 8
         }
       ],
       "related_sources": []
     },
     {
-      "id": "ba716f0bd7e73a89",
-      "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
-      "source": "The Hacker News",
-      "source_url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
-      "published_at": "2026-12-30T15:07:26+00:00",
-      "collected_at": "2026-12-30T20:31:26.688469+00:00",
-      "category": "Cloud Security",
-      "severity": "Medium",
-      "summary": "UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass authentication.",
-      "why_it_matters": "Organizations should inventory potentially affected products, review the original advisory and prioritize the available security update, and monitor for credible exploitation evidence.",
-      "affected_products": [],
-      "affected_vendors": [],
-      "cves": [
-        "CVE-2026-162355"
-      ],
-      "cvss_score": 9.6,
-      "known_exploited": false,
-      "active_exploitation": false,
-      "patch_available": true,
-      "vendor_advisory_url": null,
-      "mitre_techniques": [],
-      "tags": [
-        "CVE"
-      ],
-      "importance_score": 26,
-      "score_breakdown": [
-        {
-          "signal": "Critical CVSS",
-          "points": 18
-        },
-        {
-          "signal": "Patch available",
-          "points": 4
-        },
-        {
-          "signal": "CVE cited",
-          "points": 4
-        }
-      ],
-      "related_sources": []
-    },
-    {
-      "id": "730228ec4da37a71",
-      "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
-      "source": "The Hacker News",
-      "source_url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
-      "published_at": "2026-12-30T15:18:58+00:00",
-      "collected_at": "2026-12-30T20:31:26.688204+00:00",
+      "id": "bd2a8cec9db6cad8",
+      "title": "Third VMware vCenter Flaw Flagged as Exploited in Two Months",
+      "source": "SecurityWeek",
+      "source_url": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/",
+      "published_at": "2026-12-31T10:30:44+00:00",
+      "collected_at": "2026-12-31T20:45:52.673235+00:00",
       "category": "Critical Vulnerabilities",
-      "severity": "Medium",
-      "summary": "A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar.",
+      "severity": "Low",
+      "summary": "CVE-2026-149566 is a high-severity authenticated command injection in sendmail workflow that leads to arbitrary command execution.",
       "why_it_matters": "Organizations should inventory potentially affected products, review the original advisory, and monitor for credible exploitation evidence.",
       "affected_products": [],
       "affected_vendors": [],
       "cves": [
-        "CVE-2026-19490"
+        "CVE-2026-149566"
       ],
-      "cvss_score": 9.3,
+      "cvss_score": null,
       "known_exploited": false,
       "active_exploitation": false,
       "patch_available": false,
@@ -264,12 +340,8 @@
       "tags": [
         "CVE"
       ],
-      "importance_score": 22,
+      "importance_score": 4,
       "score_breakdown": [
-        {
-          "signal": "Critical CVSS",
-          "points": 18
-        },
         {
           "signal": "CVE cited",
           "points": 4
@@ -278,16 +350,16 @@
       "related_sources": []
     },
     {
-      "id": "b4bca5197e060d67",
-      "title": "Oscar Health Data Breaches Impact 8.1 Million People",
-      "source": "SecurityWeek",
-      "source_url": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/",
-      "published_at": "2026-12-30T09:06:43+00:00",
-      "collected_at": "2026-12-30T20:31:26.992811+00:00",
-      "category": "Data Breaches",
+      "id": "58c9aaacdb16caa3",
+      "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+      "source": "BleepingComputer",
+      "source_url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+      "published_at": "2026-12-31T16:14:11+00:00",
+      "collected_at": "2026-12-31T20:45:52.462755+00:00",
+      "category": "Artificial Intelligence",
       "severity": "Low",
-      "summary": "Contact information, Social Security numbers, and health insurance details were stolen in three separate incidents.",
-      "why_it_matters": "Potentially affected organizations and individuals should follow confirmed notifications, review exposed-data risk, and strengthen monitoring for follow-on fraud or credential abuse.",
+      "summary": "Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models.",
+      "why_it_matters": "Security and technology teams should assess the development for changes to model risk, data handling, access controls, and their existing AI governance.",
       "affected_products": [],
       "affected_vendors": [],
       "cves": [],
@@ -298,28 +370,23 @@
       "vendor_advisory_url": null,
       "mitre_techniques": [],
       "tags": [
-        "Data Breach"
+        "AI"
       ],
-      "importance_score": 10,
-      "score_breakdown": [
-        {
-          "signal": "Major data exposure",
-          "points": 10
-        }
-      ],
+      "importance_score": 0,
+      "score_breakdown": [],
       "related_sources": []
     },
     {
-      "id": "99914970dea20879",
-      "title": "ezTaxReturn Data Breach Impacts 2.6 Million People",
-      "source": "SecurityWeek",
-      "source_url": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/",
-      "published_at": "2026-12-30T07:23:20+00:00",
-      "collected_at": "2026-12-30T20:31:26.993274+00:00",
-      "category": "Data Breaches",
+      "id": "50dd9c0c8210964b",
+      "title": "AI-powered approach could unlock more powerful magnets for fusion energy",
+      "source": "MIT News AI",
+      "source_url": "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231",
+      "published_at": "2026-12-31T16:00:00+00:00",
+      "collected_at": "2026-12-31T20:45:54.656578+00:00",
+      "category": "Artificial Intelligence",
       "severity": "Low",
-      "summary": "ezTaxReturn provides online services for preparing and filing federal and state tax returns.",
-      "why_it_matters": "Potentially affected organizations and individuals should follow confirmed notifications, review exposed-data risk, and strengthen monitoring for follow-on fraud or credential abuse.",
+      "summary": "MIT researchers developed a way to simulate the effect of microstructural defects in the superconducting magnets that enable smaller fusion reactors.",
+      "why_it_matters": "Security and technology teams should assess the development for changes to model risk, data handling, access controls, and their existing AI governance.",
       "affected_products": [],
       "affected_vendors": [],
       "cves": [],
@@ -329,83 +396,71 @@
       "patch_available": false,
       "vendor_advisory_url": null,
       "mitre_techniques": [],
-      "tags": [
-        "Data Breach"
-      ],
-      "importance_score": 10,
-      "score_breakdown": [
-        {
-          "signal": "Major data exposure",
-          "points": 10
-        }
-      ],
+      "tags": [],
+      "importance_score": 0,
+      "score_breakdown": [],
       "related_sources": []
     },
     {
-      "id": "0157789e617f56b5",
-      "title": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks",
+      "id": "03d57a6186f15125",
+      "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+      "source": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+      "published_at": "2026-12-31T11:54:01+00:00",
+      "collected_at": "2026-12-31T20:45:52.362746+00:00",
+      "category": "General Cybersecurity",
+      "severity": "Low",
+      "summary": "GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows.",
+      "why_it_matters": "Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.",
+      "affected_products": [],
+      "affected_vendors": [],
+      "cves": [],
+      "cvss_score": null,
+      "known_exploited": false,
+      "active_exploitation": false,
+      "patch_available": false,
+      "vendor_advisory_url": null,
+      "mitre_techniques": [],
+      "tags": [],
+      "importance_score": 0,
+      "score_breakdown": [],
+      "related_sources": []
+    },
+    {
+      "id": "c312d4386bed4965",
+      "title": "Zoho Customer Data Exfiltrated in Social Engineering Attack",
       "source": "SecurityWeek",
-      "source_url": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/",
-      "published_at": "2026-12-30T08:22:42+00:00",
-      "collected_at": "2026-12-30T20:31:26.993110+00:00",
+      "source_url": "https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/",
+      "published_at": "2026-12-31T10:11:07+00:00",
+      "collected_at": "2026-12-31T20:45:52.673516+00:00",
+      "category": "General Cybersecurity",
+      "severity": "Low",
+      "summary": "Hackers compromised two employee accounts and used them to copy customer information from Zoho’s systems.",
+      "why_it_matters": "Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.",
+      "affected_products": [],
+      "affected_vendors": [],
+      "cves": [],
+      "cvss_score": null,
+      "known_exploited": false,
+      "active_exploitation": false,
+      "patch_available": false,
+      "vendor_advisory_url": null,
+      "mitre_techniques": [],
+      "tags": [],
+      "importance_score": 0,
+      "score_breakdown": [],
+      "related_sources": []
+    },
+    {
+      "id": "561b229bfefdece7",
+      "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+      "source": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+      "published_at": "2026-12-31T08:51:31+00:00",
+      "collected_at": "2026-12-31T20:45:52.362937+00:00",
       "category": "Critical Vulnerabilities",
       "severity": "Low",
-      "summary": "The max-severity flaw was fixed in UI-TARS source code, but the patch was never pushed to NPM.",
-      "why_it_matters": "Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.",
-      "affected_products": [],
-      "affected_vendors": [],
-      "cves": [],
-      "cvss_score": null,
-      "known_exploited": false,
-      "active_exploitation": false,
-      "patch_available": true,
-      "vendor_advisory_url": null,
-      "mitre_techniques": [],
-      "tags": [],
-      "importance_score": 4,
-      "score_breakdown": [
-        {
-          "signal": "Patch available",
-          "points": 4
-        }
-      ],
-      "related_sources": []
-    },
-    {
-      "id": "629a24309f39db1d",
-      "title": "Princess Cruises phishing emails use real customer booking data",
-      "source": "BleepingComputer",
-      "source_url": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
-      "published_at": "2026-12-30T16:31:42+00:00",
-      "collected_at": "2026-12-30T20:31:26.776578+00:00",
-      "category": "General Cybersecurity",
-      "severity": "Low",
-      "summary": "Princess Cruises customers are being targeted in a phishing campaign that uses legitimate reservation information and company emails to trick recipients into sharing their credit card information.",
-      "why_it_matters": "Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.",
-      "affected_products": [],
-      "affected_vendors": [],
-      "cves": [],
-      "cvss_score": null,
-      "known_exploited": false,
-      "active_exploitation": false,
-      "patch_available": false,
-      "vendor_advisory_url": null,
-      "mitre_techniques": [],
-      "tags": [],
-      "importance_score": 0,
-      "score_breakdown": [],
-      "related_sources": []
-    },
-    {
-      "id": "57c79ee1ef3be58a",
-      "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
-      "source": "BleepingComputer",
-      "source_url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
-      "published_at": "2026-12-30T15:26:18+00:00",
-      "collected_at": "2026-12-30T20:31:26.776761+00:00",
-      "category": "Malware",
-      "severity": "Low",
-      "summary": "An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about 80 minutes.",
+      "summary": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week.",
       "why_it_matters": "Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.",
       "affected_products": [],
       "affected_vendors": [],
@@ -417,100 +472,22 @@
       "vendor_advisory_url": null,
       "mitre_techniques": [],
       "tags": [
-        "Malware"
+        "AI"
       ],
       "importance_score": 0,
       "score_breakdown": [],
       "related_sources": []
     },
     {
-      "id": "051b920a557d2ddd",
-      "title": "Apache Software Foundation discloses breach, resets credentials",
-      "source": "BleepingComputer",
-      "source_url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
-      "published_at": "2026-12-30T13:58:29+00:00",
-      "collected_at": "2026-12-30T20:31:26.776925+00:00",
-      "category": "General Cybersecurity",
-      "severity": "Low",
-      "summary": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident.",
-      "why_it_matters": "Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.",
-      "affected_products": [],
-      "affected_vendors": [],
-      "cves": [],
-      "cvss_score": null,
-      "known_exploited": false,
-      "active_exploitation": false,
-      "patch_available": false,
-      "vendor_advisory_url": null,
-      "mitre_techniques": [],
-      "tags": [],
-      "importance_score": 0,
-      "score_breakdown": [],
-      "related_sources": []
-    },
-    {
-      "id": "3adb4cae8fc3e563",
-      "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
-      "source": "BleepingComputer",
-      "source_url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
-      "published_at": "2026-12-30T12:51:52+00:00",
-      "collected_at": "2026-12-30T20:31:26.777247+00:00",
-      "category": "General Cybersecurity",
-      "severity": "Low",
-      "summary": "A 26-year-old local privilege escalation flaw in the GNU C Library (glibc) allows unprivileged local attackers to gain root on default installations of major Linux distributions.",
-      "why_it_matters": "Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.",
-      "affected_products": [],
-      "affected_vendors": [],
-      "cves": [],
-      "cvss_score": null,
-      "known_exploited": false,
-      "active_exploitation": false,
-      "patch_available": false,
-      "vendor_advisory_url": null,
-      "mitre_techniques": [],
-      "tags": [],
-      "importance_score": 0,
-      "score_breakdown": [],
-      "related_sources": []
-    },
-    {
-      "id": "ffd98c4b9480cf0b",
-      "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+      "id": "1bbd46d3c8145f3f",
+      "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
       "source": "The Hacker News",
-      "source_url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
-      "published_at": "2026-12-30T11:42:48+00:00",
-      "collected_at": "2026-12-30T20:31:26.688648+00:00",
-      "category": "Malware",
-      "severity": "Low",
-      "summary": "Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of data from compromised Macs.",
-      "why_it_matters": "Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.",
-      "affected_products": [],
-      "affected_vendors": [],
-      "cves": [],
-      "cvss_score": null,
-      "known_exploited": false,
-      "active_exploitation": false,
-      "patch_available": false,
-      "vendor_advisory_url": null,
-      "mitre_techniques": [],
-      "tags": [
-        "AI",
-        "Malware"
-      ],
-      "importance_score": 0,
-      "score_breakdown": [],
-      "related_sources": []
-    },
-    {
-      "id": "e302be09ecac19b0",
-      "title": "Coinbase says Christmas Day hack didn't affect customer funds",
-      "source": "BleepingComputer",
-      "source_url": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
-      "published_at": "2026-12-30T09:16:32+00:00",
-      "collected_at": "2026-12-30T20:31:26.777403+00:00",
+      "source_url": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+      "published_at": "2026-12-31T08:34:19+00:00",
+      "collected_at": "2026-12-31T20:45:52.363269+00:00",
       "category": "General Cybersecurity",
       "severity": "Low",
-      "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers behind a crypto theft incident on Christmas Day didn't steal any customer funds.",
+      "summary": "Google has announced that it's upgrading Android's network stack to be quantum-resistant to combat the threat posed by the advent of a future quantum computer.",
       "why_it_matters": "Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.",
       "affected_products": [],
       "affected_vendors": [],
@@ -527,65 +504,15 @@
       "related_sources": []
     },
     {
-      "id": "8c01992428f7bab2",
-      "title": "Wyoming Becomes Fourth State to Declare Cyber Emergency in December",
+      "id": "403d8f7a98d823f0",
+      "title": "US Government Names Crypto Algorithms at Risk From AI Discoveries",
       "source": "SecurityWeek",
-      "source_url": "https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/",
-      "published_at": "2026-12-30T09:03:21+00:00",
-      "collected_at": "2026-12-30T20:31:26.992963+00:00",
+      "source_url": "https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/",
+      "published_at": "2026-12-31T08:33:19+00:00",
+      "collected_at": "2026-12-31T20:45:52.673799+00:00",
       "category": "General Cybersecurity",
       "severity": "Low",
-      "summary": "Four December cyberattacks, two of them believed to be AI-assisted, disrupted state services and exposed personal information.",
-      "why_it_matters": "Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.",
-      "affected_products": [],
-      "affected_vendors": [],
-      "cves": [],
-      "cvss_score": null,
-      "known_exploited": false,
-      "active_exploitation": false,
-      "patch_available": false,
-      "vendor_advisory_url": null,
-      "mitre_techniques": [],
-      "tags": [],
-      "importance_score": 0,
-      "score_breakdown": [],
-      "related_sources": []
-    },
-    {
-      "id": "587a6d821979789c",
-      "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
-      "source": "BleepingComputer",
-      "source_url": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
-      "published_at": "2026-12-30T08:14:11+00:00",
-      "collected_at": "2026-12-30T20:31:26.777554+00:00",
-      "category": "General Cybersecurity",
-      "severity": "Low",
-      "summary": "A 12-year-old Linux kernel security flaw (dubbed BunkerBuster) can let remote attackers bypass host-based IPv6 firewall rules and reach internal or restricted network services like SSH, even when the firewall explicitly blocks external access.",
-      "why_it_matters": "Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.",
-      "affected_products": [],
-      "affected_vendors": [],
-      "cves": [],
-      "cvss_score": null,
-      "known_exploited": false,
-      "active_exploitation": false,
-      "patch_available": false,
-      "vendor_advisory_url": null,
-      "mitre_techniques": [],
-      "tags": [],
-      "importance_score": 0,
-      "score_breakdown": [],
-      "related_sources": []
-    },
-    {
-      "id": "66b76588d56088e3",
-      "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
-      "source": "The Hacker News",
-      "source_url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
-      "published_at": "2026-12-30T07:57:59+00:00",
-      "collected_at": "2026-12-30T20:31:26.688816+00:00",
-      "category": "Malware",
-      "severity": "Low",
-      "summary": "An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that has infected thousands of iPhones across more than 90 countries and territories in late December 2026.",
+      "summary": "Agencies say DSA, old Diffie-Hellman groups and pairing-based cryptography need immediate attention, with P-256 and Ed25519 next.",
       "why_it_matters": "Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.",
       "affected_products": [],
       "affected_vendors": [],
@@ -597,22 +524,22 @@
       "vendor_advisory_url": null,
       "mitre_techniques": [],
       "tags": [
-        "Malware"
+        "AI"
       ],
       "importance_score": 0,
       "score_breakdown": [],
       "related_sources": []
     },
     {
-      "id": "fcefd9a3dd7ae26d",
-      "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
-      "source": "The Hacker News",
-      "source_url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
-      "published_at": "2026-12-30T02:38:42+00:00",
-      "collected_at": "2026-12-30T20:31:26.689142+00:00",
+      "id": "16068588fa302a3d",
+      "title": "New Vim flaw allows Linux, macOS command execution when opening files",
+      "source": "BleepingComputer",
+      "source_url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+      "published_at": "2026-12-31T08:15:23+00:00",
+      "collected_at": "2026-12-31T20:45:52.463246+00:00",
       "category": "General Cybersecurity",
       "severity": "Low",
-      "summary": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week.",
+      "summary": "A vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems allows attackers to execute arbitrary operating system commands when users open specially crafted text files.",
       "why_it_matters": "Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.",
       "affected_products": [],
       "affected_vendors": [],
@@ -629,15 +556,15 @@
       "related_sources": []
     },
     {
-      "id": "f58461bea72bd68c",
-      "title": "Happy 17th Birthday to KrebsOnSecurity.com",
-      "source": "Krebs on Security",
-      "source_url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
-      "published_at": "2026-12-29T23:17:21+00:00",
-      "collected_at": "2026-12-30T20:31:26.912602+00:00",
+      "id": "04d40ad366e0b0af",
+      "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+      "source": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+      "published_at": "2026-12-31T01:18:44+00:00",
+      "collected_at": "2026-12-31T20:45:52.363586+00:00",
       "category": "General Cybersecurity",
       "severity": "Low",
-      "summary": "KrebsOnSecurity celebrates its 17th anniversary today! Congratulations on making it through a rather tumultuous year that ceaselessly tested us on nearly everything we've learned about security.",
+      "summary": "Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to \"copy information from the system where we keep our customer records,\" the business software maker said this week.",
       "why_it_matters": "Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.",
       "affected_products": [],
       "affected_vendors": [],
@@ -649,6 +576,60 @@
       "vendor_advisory_url": null,
       "mitre_techniques": [],
       "tags": [],
+      "importance_score": 0,
+      "score_breakdown": [],
+      "related_sources": []
+    },
+    {
+      "id": "2dc73d200a53e785",
+      "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+      "source": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+      "published_at": "2026-12-31T01:14:13+00:00",
+      "collected_at": "2026-12-31T20:45:52.363738+00:00",
+      "category": "Artificial Intelligence",
+      "severity": "Low",
+      "summary": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public.",
+      "why_it_matters": "Security and technology teams should assess the development for changes to model risk, data handling, access controls, and their existing AI governance.",
+      "affected_products": [],
+      "affected_vendors": [],
+      "cves": [],
+      "cvss_score": null,
+      "known_exploited": false,
+      "active_exploitation": false,
+      "patch_available": false,
+      "vendor_advisory_url": null,
+      "mitre_techniques": [],
+      "tags": [
+        "AI"
+      ],
+      "importance_score": 0,
+      "score_breakdown": [],
+      "related_sources": []
+    },
+    {
+      "id": "3fee2b81669429e6",
+      "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+      "source": "BleepingComputer",
+      "source_url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+      "published_at": "2026-12-30T22:47:28+00:00",
+      "collected_at": "2026-12-31T20:45:52.463390+00:00",
+      "category": "General Cybersecurity",
+      "severity": "Low",
+      "summary": "The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic curve cryptography that helps secure web traffic, software, and remote logins.",
+      "why_it_matters": "Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.",
+      "affected_products": [],
+      "affected_vendors": [],
+      "cves": [],
+      "cvss_score": null,
+      "known_exploited": false,
+      "active_exploitation": false,
+      "patch_available": false,
+      "vendor_advisory_url": null,
+      "mitre_techniques": [],
+      "tags": [
+        "AI"
+      ],
       "importance_score": 0,
       "score_breakdown": [],
       "related_sources": []
